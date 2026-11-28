@@ -6,6 +6,11 @@ final class Recipe {
     /// Stable identifier used by the seed files, e.g. "frango-grelhado-arroz-brocolos".
     var key: String = ""
     var name: String = ""
+    /// Raw value of the `RecipeCategory`.
+    var categoryValue: String = RecipeCategory.other.rawValue
+    /// Comes from the bundled library. The app refreshes these at every launch, so they aren't edited
+    /// in place: to change one, duplicate it.
+    var isLibrary: Bool = false
     var servings: Int = 1
     var prepMinutes: Int = 0
     /// Raw values of the `MealType`s this recipe fits.
@@ -20,12 +25,24 @@ final class Recipe {
     @Relationship(deleteRule: .cascade, inverse: \RecipeIngredient.recipe)
     var ingredients: [RecipeIngredient]? = []
 
-    init(key: String, name: String, servings: Int, mealTypes: [MealType] = [], prepMinutes: Int = 0) {
+    init(
+        key: String,
+        name: String,
+        servings: Int,
+        category: RecipeCategory = .other,
+        mealTypes: [MealType] = [],
+        prepMinutes: Int = 0
+    ) {
         self.key = key
         self.name = name
         self.servings = servings
+        categoryValue = category.rawValue
         self.prepMinutes = prepMinutes
         mealTypeValues = mealTypes.map(\.rawValue)
+    }
+
+    var category: RecipeCategory {
+        RecipeCategory(rawValue: categoryValue) ?? .other
     }
 
     var mealTypes: [MealType] {
@@ -37,7 +54,8 @@ final class Recipe {
         (ingredients ?? []).sorted { $0.position < $1.position }
     }
 
-    /// Nutrition of one serving, or `nil` while an ingredient has no food or can't be converted to grams.
+    /// Nutrition of one serving, or `nil` while an ingredient has no food, its food has no nutrition data
+    /// or it can't be converted to grams.
     var nutritionPerServing: NutritionFacts? {
         var inputs: [IngredientInput] = []
         for ingredient in ingredients ?? [] {

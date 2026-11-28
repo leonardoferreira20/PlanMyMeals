@@ -32,6 +32,22 @@ struct NutritionCalculatorTests {
         #expect(perServing == chickenPer100g)
     }
 
+    @Test func toTasteIngredientsNeedNoNutritionData() {
+        let bayLeaf = IngredientInput(nutritionPer100g: nil, conversion: FoodConversion(), quantity: Quantity(amount: 0, unit: .toTaste))
+
+        let perServing = NutritionCalculator.nutritionPerServing(of: [ingredient(chickenPer100g, grams: 100), bayLeaf], servings: 1)
+
+        #expect(perServing == chickenPer100g)
+    }
+
+    @Test func ingredientWithoutNutritionDataGivesNoTotal() {
+        let smokedSalmon = IngredientInput(nutritionPer100g: nil, conversion: FoodConversion(), quantity: Quantity(amount: 50, unit: .gram))
+
+        let perServing = NutritionCalculator.nutritionPerServing(of: [ingredient(chickenPer100g, grams: 100), smokedSalmon], servings: 1)
+
+        #expect(perServing == nil)
+    }
+
     @Test func unconvertibleIngredientGivesNoTotal() {
         let eggsWithoutWeight = IngredientInput(
             nutritionPer100g: NutritionFacts(energyKcal: 150, protein: 12.5),

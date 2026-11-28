@@ -11,5 +11,8 @@ build/
 # macOS
 .DS_Store
 
+# Excel do INSA: descarrega-se do PortFIR (ver Tools/README.md)
+*.xlsx
+
 # Configuração local do Claude Code
 .claude/settings.local.json

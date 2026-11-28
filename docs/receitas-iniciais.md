@@ -1,15 +1,15 @@
 # Biblioteca inicial de receitas
 
-Estado: **aprovada** (2026-11-22). Próximo passo: passar a JSON em `Resources/Seed/recipes.json` (ver CLAUDE.md, secção 4.3).
+Estado: **aprovada** (2026-11-22; abacate, pepino e curgete retirados a pedido no mesmo dia) e passada a JSON, com quantidades e passos, em `PlanMyMeals/Resources/Seed/recipes.json` (ver CLAUDE.md, secção 4.3).
 
 ## Critérios
 
-- **Não gosto de**: iogurte (e skyr), papas de aveia, banana, leite, abóbora, polvo, lulas, pota, tomate e lentilhas, nem de queijos fortes. Nenhuma receita os usa, nem como ingrediente secundário.
+- **Não gosto de**: iogurte (e skyr), papas de aveia, banana, leite, abóbora, polvo, lulas, pota, tomate, lentilhas, abacate, pepino e curgete, nem de queijos fortes. Nenhuma receita os usa, nem como ingrediente secundário.
 - **Exceções**: molho de tomate cozinhado (receitas marcadas com \*) e queijo flamengo, que é suave, só nas tostas mistas e nos croissants.
 - **Pouco tempo para cozinhar**: todos os pratos fazem-se em 30 minutos ou menos. As sopas fazem-se em quantidade, uma ou duas vezes por semana.
 - **Atalhos**: grão e feijão já cozidos (lata ou frasco), legumes congelados (brócolos, feijão-verde, ervilhas, espinafres), bacalhau já demolhado (ultracongelado).
-- **Proteína em todas as refeições principais**. Sem leite nem iogurte, os pequenos-almoços ficam à base de ovos, fiambre de peru, queijo flamengo, salmão fumado e manteiga de amendoim.
-- As calorias e a proteína **não aparecem aqui de propósito**: são calculadas pela app a partir da tabela do INSA quando as receitas forem escritas com quantidades (peso cru).
+- **Proteína em todas as refeições principais**. Sem leite nem iogurte, os pequenos-almoços ficam à base de ovos, fiambre de peru, queijo flamengo, salmão fumado, húmus e manteiga de amendoim.
+- As calorias e a proteína **não aparecem aqui de propósito**: a app calcula-as a partir das quantidades em peso cru de `recipes.json` e da base de alimentos.
 - **Marmita**: aguenta ser levada e reaquecida, ou comida fria. **Frigorífico**: dias que aguenta depois de cozinhada, com margem de segurança. **Congela**: pode ir ao congelador em doses. **Tempo**: preparação total aproximada.
 - Os pratos principais e as saladas servem para almoço e jantar.
 
@@ -22,10 +22,10 @@ Estado: **aprovada** (2026-11-22). Próximo passo: passar a JSON em `Resources/S
 | Tosta mista de fiambre de peru e queijo flamengo (também lanche) | Fiambre de peru, queijo flamengo | 10 min |
 | Croissant com fiambre de peru e queijo flamengo (também lanche) | Fiambre de peru, queijo flamengo | 5 min |
 | Wrap de ovos mexidos e fiambre de peru | Ovos, fiambre de peru | 10 min |
-| Torrada com abacate e ovo cozido | Ovos | 10 min |
+| Torrada com húmus e ovo cozido | Ovos | 10 min |
 | Torrada com salmão fumado e ovo mexido | Salmão fumado, ovos | 10 min |
 | Pão de mistura com manteiga de amendoim e maçã | Amendoim | 5 min |
-| Pão de mistura com peito de peru e abacate | Peito de peru | 5 min |
+| Sandes de peito de peru e ovo cozido | Peito de peru, ovos | 12 min |
 
 ## Lanches e ceias (8)
 
@@ -36,7 +36,7 @@ Estado: **aprovada** (2026-11-22). Próximo passo: passar a JSON em `Resources/S
 | Tremoços | Tremoço | ✓ |
 | Sandes de atum com alface | Atum | — |
 | Sandes de peito de peru com alface | Peito de peru | — |
-| Húmus com palitos de cenoura e pepino | Grão | ✓ |
+| Húmus com palitos de cenoura e pimento | Grão | ✓ |
 | Frutos secos e uma peça de fruta | Frutos secos | ✓ |
 | Wrap de frango com alface (sobras) | Frango | — |
 
@@ -107,6 +107,6 @@ Entrada opcional do almoço e do jantar (ver CLAUDE.md, secção 4.4). Cada pane
 |---|---|---|---|
 | Sopa de legumes | 3 dias | ✓ | 40 min |
 | Caldo verde | 3 dias | ✓ | 35 min |
-| Creme de curgete | 3 dias | ✓ | 30 min |
+| Creme de cenoura | 3 dias | ✓ | 30 min |
 | Sopa de feijão com couve | 3 dias | ✓ | 40 min |
 | Canja de galinha | 3 dias | ✓ | 40 min |

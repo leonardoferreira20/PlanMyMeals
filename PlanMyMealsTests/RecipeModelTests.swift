@@ -49,4 +49,19 @@ struct RecipeModelTests {
 
         #expect(recipe.nutritionPerServing == nil)
     }
+
+    @Test func foodWithoutNutritionDataLeavesTheRecipeWithoutNutrition() {
+        let recipe = Recipe(key: "torrada-salmao-fumado", name: "Torrada com salmão fumado", servings: 1)
+        container.mainContext.insert(recipe)
+
+        recipe.ingredients = [
+            RecipeIngredient(
+                food: Food(key: "salmao-fumado", name: "Salmão fumado", nutritionPer100g: nil),
+                quantity: Quantity(amount: 50, unit: .gram),
+                position: 0
+            ),
+        ]
+
+        #expect(recipe.nutritionPerServing == nil)
+    }
 }

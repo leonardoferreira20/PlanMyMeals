@@ -16,4 +16,9 @@ nonisolated enum MealType: String, CaseIterable, Codable, Sendable {
         case .supper: "Ceia"
         }
     }
+
+    /// Position in the day, from 0 for breakfast.
+    var order: Int {
+        Self.allCases.firstIndex(of: self) ?? 0
+    }
 }

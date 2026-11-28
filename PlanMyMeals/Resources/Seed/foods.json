@@ -1,0 +1,1596 @@
+{
+  "source": "Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P. - INSA. v 7.1 - 2026",
+  "foods": [
+    {
+      "key": "maca",
+      "name": "Maçã",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 57,
+        "protein": 0,
+        "carbohydrates": 12.2,
+        "fat": 0.5,
+        "fiber": 1.4
+      },
+      "gramsPerPiece": 150,
+      "insa": {
+        "code": "40200010",
+        "name": "Maçã (média com e sem casca)"
+      }
+    },
+    {
+      "key": "pera",
+      "name": "Pera",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 57,
+        "protein": 0.1,
+        "carbohydrates": 12.2,
+        "fat": 0.4,
+        "fiber": 1.9
+      },
+      "gramsPerPiece": 150,
+      "insa": {
+        "code": "680",
+        "name": "Pera (5 variedades)"
+      }
+    },
+    {
+      "key": "laranja",
+      "name": "Laranja",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 52,
+        "protein": 0.9,
+        "carbohydrates": 10.5,
+        "fat": 0.1,
+        "fiber": 1.6
+      },
+      "gramsPerPiece": 150,
+      "insa": {
+        "code": "658",
+        "name": "Laranja (3 variedades)"
+      }
+    },
+    {
+      "key": "tangerina",
+      "name": "Tangerina",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 44,
+        "protein": 0.7,
+        "carbohydrates": 8.7,
+        "fat": 0.1,
+        "fiber": 1.7
+      },
+      "gramsPerPiece": 60,
+      "insa": {
+        "code": "691",
+        "name": "Tangerina"
+      }
+    },
+    {
+      "key": "kiwi",
+      "name": "Kiwi",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 54,
+        "protein": 0.9,
+        "carbohydrates": 9.5,
+        "fat": 0.5,
+        "fiber": 2.2
+      },
+      "gramsPerPiece": 75,
+      "insa": {
+        "code": "657",
+        "name": "Quivi, \"Kiwi\""
+      }
+    },
+    {
+      "key": "abacate",
+      "name": "Abacate",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 176,
+        "protein": 1.1,
+        "carbohydrates": 2.3,
+        "fat": 17.4,
+        "fiber": 3
+      },
+      "gramsPerPiece": 140,
+      "insa": {
+        "code": "624",
+        "name": "Abacate, Hass"
+      }
+    },
+    {
+      "key": "limao",
+      "name": "Limão",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 25,
+        "protein": 0.3,
+        "carbohydrates": 1.5,
+        "fat": 0,
+        "fiber": 0
+      },
+      "gramsPerPiece": 35,
+      "gramsPerMilliliter": 1.03,
+      "insa": {
+        "code": "744",
+        "name": "Sumo de limão, fresco (espremido)"
+      },
+      "note": "Valores do sumo: um limão dá cerca de 35 g."
+    },
+    {
+      "key": "alface",
+      "name": "Alface",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 12,
+        "protein": 0.9,
+        "carbohydrates": 1.5,
+        "fat": 0,
+        "fiber": 1.1
+      },
+      "insa": {
+        "code": "584",
+        "name": "Alface"
+      },
+      "package": {
+        "grams": 300,
+        "name": "pé"
+      }
+    },
+    {
+      "key": "pepino",
+      "name": "Pepino",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 19,
+        "protein": 1.4,
+        "carbohydrates": 1.7,
+        "fat": 0.6,
+        "fiber": 0.7
+      },
+      "gramsPerPiece": 300,
+      "insa": {
+        "code": "611",
+        "name": "Pepino cru"
+      }
+    },
+    {
+      "key": "cenoura",
+      "name": "Cenoura",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 25,
+        "protein": 0.6,
+        "carbohydrates": 4.4,
+        "fat": 0,
+        "fiber": 2.6
+      },
+      "gramsPerPiece": 80,
+      "insa": {
+        "code": "600",
+        "name": "Cenoura crua"
+      },
+      "package": {
+        "grams": 1000,
+        "name": "saco"
+      }
+    },
+    {
+      "key": "cebola",
+      "name": "Cebola",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 20,
+        "protein": 0.9,
+        "carbohydrates": 3.1,
+        "fat": 0.2,
+        "fiber": 1.3
+      },
+      "gramsPerPiece": 120,
+      "insa": {
+        "code": "597",
+        "name": "Cebola crua"
+      },
+      "package": {
+        "grams": 1000,
+        "name": "saco"
+      }
+    },
+    {
+      "key": "cebola-roxa",
+      "name": "Cebola roxa",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 43,
+        "protein": 0.7,
+        "carbohydrates": 8.6,
+        "fat": 0,
+        "fiber": 2.7
+      },
+      "gramsPerPiece": 120,
+      "insa": {
+        "code": "220001",
+        "name": "Cebola roxa, crua"
+      }
+    },
+    {
+      "key": "alho",
+      "name": "Alho",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 72,
+        "protein": 3.8,
+        "carbohydrates": 11.3,
+        "fat": 0.6,
+        "fiber": 3
+      },
+      "gramsPerPiece": 5,
+      "pieceName": "dente",
+      "insa": {
+        "code": "8",
+        "name": "Alho cru"
+      }
+    },
+    {
+      "key": "alho-frances",
+      "name": "Alho-francês",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 26,
+        "protein": 1.8,
+        "carbohydrates": 2.9,
+        "fat": 0.3,
+        "fiber": 2.4
+      },
+      "gramsPerPiece": 150,
+      "insa": {
+        "code": "581",
+        "name": "Alho-francês cru"
+      }
+    },
+    {
+      "key": "curgete",
+      "name": "Curgete",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 19,
+        "protein": 1.6,
+        "carbohydrates": 2,
+        "fat": 0.3,
+        "fiber": 1
+      },
+      "gramsPerPiece": 250,
+      "insa": {
+        "code": "621",
+        "name": "Curgete crua"
+      }
+    },
+    {
+      "key": "pimento",
+      "name": "Pimento",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 27,
+        "protein": 1.6,
+        "carbohydrates": 2.7,
+        "fat": 0.6,
+        "fiber": 2
+      },
+      "gramsPerPiece": 150,
+      "insa": {
+        "code": "612",
+        "name": "Pimento cru"
+      }
+    },
+    {
+      "key": "cogumelos",
+      "name": "Cogumelos",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 18,
+        "protein": 1.8,
+        "carbohydrates": 0.5,
+        "fat": 0.5,
+        "fiber": 2.3
+      },
+      "insa": {
+        "code": "603",
+        "name": "Cogumelos, genérico"
+      },
+      "package": {
+        "grams": 250,
+        "name": "caixa"
+      }
+    },
+    {
+      "key": "batata",
+      "name": "Batata",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 90,
+        "protein": 2.5,
+        "carbohydrates": 19.2,
+        "fat": 0,
+        "fiber": 1.6
+      },
+      "gramsPerPiece": 150,
+      "insa": {
+        "code": "585",
+        "name": "Batata crua"
+      },
+      "package": {
+        "grams": 2000,
+        "name": "saco"
+      }
+    },
+    {
+      "key": "batata-doce",
+      "name": "Batata-doce",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 123,
+        "protein": 1,
+        "carbohydrates": 28.3,
+        "fat": 0,
+        "fiber": 2.7
+      },
+      "gramsPerPiece": 250,
+      "insa": {
+        "code": "593",
+        "name": "Batata doce crua"
+      }
+    },
+    {
+      "key": "couve-galega",
+      "name": "Couve-galega (para caldo verde)",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 32,
+        "protein": 2.4,
+        "carbohydrates": 3.1,
+        "fat": 0.4,
+        "fiber": 3.1
+      },
+      "insa": {
+        "code": "558",
+        "name": "Couve-galega crua"
+      },
+      "package": {
+        "grams": 250,
+        "name": "saco"
+      }
+    },
+    {
+      "key": "couve-lombarda",
+      "name": "Couve-lombarda",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 26,
+        "protein": 2.4,
+        "carbohydrates": 2.1,
+        "fat": 0.2,
+        "fiber": 3.1
+      },
+      "insa": {
+        "code": "560",
+        "name": "Couve-lombarda crua"
+      }
+    },
+    {
+      "key": "salsa",
+      "name": "Salsa",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 20,
+        "protein": 3.1,
+        "carbohydrates": 0.4,
+        "fat": 0,
+        "fiber": 2.9
+      },
+      "insa": {
+        "code": "6",
+        "name": "Salsa fresca"
+      }
+    },
+    {
+      "key": "coentros",
+      "name": "Coentros",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 28,
+        "protein": 2.4,
+        "carbohydrates": 1.8,
+        "fat": 0.6,
+        "fiber": 2.9
+      },
+      "insa": {
+        "code": "7",
+        "name": "Coentros crus"
+      }
+    },
+    {
+      "key": "hortela",
+      "name": "Hortelã",
+      "section": "produce",
+      "nutritionPer100g": {
+        "energyKcal": 51,
+        "protein": 3.8,
+        "carbohydrates": 5.3,
+        "fat": 0.7,
+        "fiber": 3.9
+      },
+      "insa": {
+        "code": "1900000031",
+        "name": "Hortelã fresca"
+      }
+    },
+    {
+      "key": "peito-frango",
+      "name": "Peito de frango",
+      "section": "butcher",
+      "nutritionPer100g": {
+        "energyKcal": 108,
+        "protein": 24.1,
+        "carbohydrates": 0,
+        "fat": 1.2,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "11",
+        "name": "Frango, peito sem pele, cru"
+      },
+      "package": {
+        "grams": 500,
+        "name": "embalagem"
+      }
+    },
+    {
+      "key": "coxa-frango",
+      "name": "Coxa de frango (sem pele e sem osso)",
+      "section": "butcher",
+      "nutritionPer100g": {
+        "energyKcal": 111,
+        "protein": 22,
+        "carbohydrates": 0,
+        "fat": 2.6,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "12",
+        "name": "Frango, perna sem pele, crua"
+      },
+      "package": {
+        "grams": 500,
+        "name": "embalagem"
+      }
+    },
+    {
+      "key": "peito-peru",
+      "name": "Peito de peru",
+      "section": "butcher",
+      "nutritionPer100g": {
+        "energyKcal": 105,
+        "protein": 23.4,
+        "carbohydrates": 0,
+        "fat": 1.3,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "284",
+        "name": "Peru, peito sem pele, cru"
+      },
+      "package": {
+        "grams": 500,
+        "name": "embalagem"
+      }
+    },
+    {
+      "key": "carne-picada-peru",
+      "name": "Carne picada de peru",
+      "section": "butcher",
+      "nutritionPer100g": {
+        "energyKcal": 105,
+        "protein": 23.4,
+        "carbohydrates": 0,
+        "fat": 1.3,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "284",
+        "name": "Peru, peito sem pele, cru"
+      },
+      "package": {
+        "grams": 400,
+        "name": "embalagem"
+      },
+      "note": "O INSA não tem carne picada de peru: usa-se o peito de peru sem pele."
+    },
+    {
+      "key": "carne-picada-vaca",
+      "name": "Carne picada de vaca",
+      "section": "butcher",
+      "nutritionPer100g": {
+        "energyKcal": 175,
+        "protein": 21.7,
+        "carbohydrates": 0,
+        "fat": 9.8,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "197",
+        "name": "Vaca para cozer ou estufar magra crua"
+      },
+      "package": {
+        "grams": 400,
+        "name": "embalagem"
+      },
+      "note": "O INSA não tem carne picada: usa-se a carne de vaca magra para cozer ou estufar."
+    },
+    {
+      "key": "bife-vaca",
+      "name": "Bife de vaca",
+      "section": "butcher",
+      "nutritionPer100g": {
+        "energyKcal": 122,
+        "protein": 20.9,
+        "carbohydrates": 0,
+        "fat": 4.3,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "217",
+        "name": "Vaca, bife cru (valor médio de acém, alcatra e lombo)"
+      },
+      "package": {
+        "grams": 400,
+        "name": "embalagem"
+      }
+    },
+    {
+      "key": "lombo-porco",
+      "name": "Lombo de porco (febras e bifanas)",
+      "section": "butcher",
+      "nutritionPer100g": {
+        "energyKcal": 131,
+        "protein": 22.2,
+        "carbohydrates": 0,
+        "fat": 4.7,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "153",
+        "name": "Porco, lombo cru"
+      },
+      "package": {
+        "grams": 500,
+        "name": "embalagem"
+      }
+    },
+    {
+      "key": "salmao",
+      "name": "Salmão",
+      "section": "fishmonger",
+      "nutritionPer100g": {
+        "energyKcal": 262,
+        "protein": 16.2,
+        "carbohydrates": 0,
+        "fat": 21.9,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "876",
+        "name": "Salmão cru"
+      },
+      "package": {
+        "grams": 250,
+        "name": "embalagem"
+      }
+    },
+    {
+      "key": "dourada",
+      "name": "Dourada",
+      "section": "fishmonger",
+      "nutritionPer100g": {
+        "energyKcal": 167,
+        "protein": 19.7,
+        "carbohydrates": 0,
+        "fat": 9.8,
+        "fiber": 0
+      },
+      "gramsPerPiece": 200,
+      "insa": {
+        "code": "828",
+        "name": "Dourada crua"
+      },
+      "note": "Uma dourada de cerca de 400 g dá cerca de 200 g de parte comestível."
+    },
+    {
+      "key": "robalo",
+      "name": "Robalo",
+      "section": "fishmonger",
+      "nutritionPer100g": {
+        "energyKcal": 106,
+        "protein": 18.5,
+        "carbohydrates": 0,
+        "fat": 3.5,
+        "fiber": 0
+      },
+      "gramsPerPiece": 200,
+      "insa": {
+        "code": "871",
+        "name": "Robalo cru"
+      },
+      "note": "Um robalo de cerca de 400 g dá cerca de 200 g de parte comestível."
+    },
+    {
+      "key": "fiambre-peru",
+      "name": "Fiambre de peito de peru",
+      "section": "deli",
+      "nutritionPer100g": {
+        "energyKcal": 85,
+        "protein": 13.8,
+        "carbohydrates": 2.6,
+        "fat": 1.9,
+        "fiber": 1.2
+      },
+      "gramsPerPiece": 15,
+      "pieceName": "fatia",
+      "insa": {
+        "code": "1166",
+        "name": "Fiambre, peito de peru"
+      },
+      "package": {
+        "grams": 150,
+        "name": "embalagem"
+      }
+    },
+    {
+      "key": "queijo-flamengo",
+      "name": "Queijo flamengo",
+      "section": "deli",
+      "nutritionPer100g": {
+        "energyKcal": 349,
+        "protein": 22.7,
+        "carbohydrates": 0.8,
+        "fat": 28.3,
+        "fiber": 0
+      },
+      "gramsPerPiece": 20,
+      "pieceName": "fatia",
+      "insa": {
+        "code": "50800032",
+        "name": "Queijo flamengo"
+      },
+      "package": {
+        "grams": 200,
+        "name": "embalagem"
+      }
+    },
+    {
+      "key": "chourico",
+      "name": "Chouriço de carne magro",
+      "section": "deli",
+      "nutritionPer100g": {
+        "energyKcal": 409,
+        "protein": 24.5,
+        "carbohydrates": 0,
+        "fat": 34.5,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "341",
+        "name": "Chouriço de carne de porco, magro, cru"
+      },
+      "package": {
+        "grams": 200,
+        "name": "unidade"
+      }
+    },
+    {
+      "key": "salmao-fumado",
+      "name": "Salmão fumado",
+      "section": "deli",
+      "nutritionPer100g": {
+        "energyKcal": 196,
+        "protein": 22,
+        "carbohydrates": 0.5,
+        "fat": 12,
+        "fiber": 0
+      },
+      "nutritionSource": "Open Food Facts (licença ODbL)",
+      "package": {
+        "grams": 100,
+        "name": "embalagem"
+      },
+      "note": "Não existe na tabela do INSA: valores do Salmão Fumado Pingo Doce (código 5601009997541), do Open Food Facts."
+    },
+    {
+      "key": "humus",
+      "name": "Húmus",
+      "section": "deli",
+      "nutritionPer100g": {
+        "energyKcal": 242,
+        "protein": 7.5,
+        "carbohydrates": 10,
+        "fat": 18,
+        "fiber": 4.8
+      },
+      "nutritionSource": "Open Food Facts (licença ODbL)",
+      "package": {
+        "grams": 180,
+        "name": "embalagem"
+      },
+      "note": "Não existe na tabela do INSA: valores do Hummus Pingo Doce (código 5607047020265), do Open Food Facts."
+    },
+    {
+      "key": "ovo",
+      "name": "Ovo",
+      "section": "dairyAndEggs",
+      "nutritionPer100g": {
+        "energyKcal": 143,
+        "protein": 12.6,
+        "carbohydrates": 0.5,
+        "fat": 10.1,
+        "fiber": 0
+      },
+      "gramsPerPiece": 50,
+      "insa": {
+        "code": "83",
+        "name": "Ovo de galinha inteiro, cru"
+      },
+      "package": {
+        "grams": 300,
+        "name": "caixa"
+      },
+      "note": "Ovo M sem casca."
+    },
+    {
+      "key": "manteiga",
+      "name": "Manteiga",
+      "section": "dairyAndEggs",
+      "nutritionPer100g": {
+        "energyKcal": 739,
+        "protein": 0.1,
+        "carbohydrates": 0.7,
+        "fat": 81.8,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "385",
+        "name": "Manteiga com sal"
+      },
+      "package": {
+        "grams": 250,
+        "name": "pacote"
+      }
+    },
+    {
+      "key": "pao-mistura",
+      "name": "Pão de mistura",
+      "section": "bakery",
+      "nutritionPer100g": {
+        "energyKcal": 272,
+        "protein": 9,
+        "carbohydrates": 53.8,
+        "fat": 1.4,
+        "fiber": 4.3
+      },
+      "gramsPerPiece": 35,
+      "pieceName": "fatia",
+      "insa": {
+        "code": "430",
+        "name": "Pão de mistura de trigo e centeio"
+      },
+      "package": {
+        "grams": 500,
+        "name": "pão"
+      }
+    },
+    {
+      "key": "pao-forma",
+      "name": "Pão de forma",
+      "section": "bakery",
+      "nutritionPer100g": {
+        "energyKcal": 284,
+        "protein": 8.7,
+        "carbohydrates": 54.5,
+        "fat": 2.7,
+        "fiber": 3.2
+      },
+      "gramsPerPiece": 30,
+      "pieceName": "fatia",
+      "insa": {
+        "code": "431",
+        "name": "Pão de forma, de trigo enriquecido"
+      },
+      "package": {
+        "grams": 500,
+        "name": "pacote"
+      }
+    },
+    {
+      "key": "croissant",
+      "name": "Croissant",
+      "section": "bakery",
+      "nutritionPer100g": {
+        "energyKcal": 418,
+        "protein": 7.5,
+        "carbohydrates": 44.6,
+        "fat": 22.8,
+        "fiber": 2.4
+      },
+      "gramsPerPiece": 50,
+      "insa": {
+        "code": "480",
+        "name": "Croissant"
+      },
+      "package": {
+        "grams": 200,
+        "name": "pacote"
+      }
+    },
+    {
+      "key": "tortilha-trigo",
+      "name": "Tortilha de trigo (wrap)",
+      "section": "bakery",
+      "nutritionPer100g": {
+        "energyKcal": 315,
+        "protein": 8,
+        "carbohydrates": 52.5,
+        "fat": 7.5,
+        "fiber": 2.75
+      },
+      "nutritionSource": "Open Food Facts (licença ODbL)",
+      "gramsPerPiece": 40,
+      "package": {
+        "grams": 320,
+        "name": "pacote"
+      },
+      "note": "Não existe na tabela do INSA: valores das Tortilhas de Trigo Continente (código 5601312105794, 40 g cada), do Open Food Facts."
+    },
+    {
+      "key": "arroz-agulha",
+      "name": "Arroz agulha",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 347,
+        "protein": 6.7,
+        "carbohydrates": 78.1,
+        "fat": 0.4,
+        "fiber": 2.1
+      },
+      "insa": {
+        "code": "402",
+        "name": "Arroz agulha cru"
+      },
+      "package": {
+        "grams": 1000,
+        "name": "pacote"
+      }
+    },
+    {
+      "key": "arroz-basmati",
+      "name": "Arroz basmati",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 347,
+        "protein": 6.7,
+        "carbohydrates": 78.1,
+        "fat": 0.4,
+        "fiber": 2.1
+      },
+      "insa": {
+        "code": "402",
+        "name": "Arroz agulha cru"
+      },
+      "package": {
+        "grams": 1000,
+        "name": "pacote"
+      },
+      "note": "O INSA não tem arroz basmati: usa-se o arroz agulha, também de grão longo."
+    },
+    {
+      "key": "esparguete",
+      "name": "Esparguete",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 360,
+        "protein": 12.1,
+        "carbohydrates": 71.1,
+        "fat": 1.9,
+        "fiber": 5.1
+      },
+      "insa": {
+        "code": "417",
+        "name": "Esparguete cru"
+      },
+      "package": {
+        "grams": 500,
+        "name": "pacote"
+      }
+    },
+    {
+      "key": "massa-curta",
+      "name": "Massa curta (penne, fusilli, macarrão)",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 360,
+        "protein": 12.1,
+        "carbohydrates": 71.1,
+        "fat": 1.9,
+        "fiber": 5.1
+      },
+      "insa": {
+        "code": "417",
+        "name": "Esparguete cru"
+      },
+      "package": {
+        "grams": 500,
+        "name": "pacote"
+      },
+      "note": "O INSA só tem esparguete: a massa curta tem a mesma composição."
+    },
+    {
+      "key": "massa-miuda",
+      "name": "Massa miúda (pevide, estrelinhas)",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 356,
+        "protein": 12.4,
+        "carbohydrates": 70,
+        "fat": 1.8,
+        "fiber": 5.1
+      },
+      "insa": {
+        "code": "418",
+        "name": "Massa miúda crua"
+      },
+      "package": {
+        "grams": 250,
+        "name": "pacote"
+      }
+    },
+    {
+      "key": "pao-ralado",
+      "name": "Pão ralado",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 359,
+        "protein": 11.2,
+        "carbohydrates": 71.6,
+        "fat": 2.3,
+        "fiber": 3.4
+      },
+      "insa": {
+        "code": "18",
+        "name": "Pão ralado"
+      },
+      "package": {
+        "grams": 250,
+        "name": "pacote"
+      }
+    },
+    {
+      "key": "grao-bico-cozido",
+      "name": "Grão-de-bico cozido (lata ou frasco)",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 119,
+        "protein": 6.8,
+        "carbohydrates": 15.1,
+        "fat": 2.1,
+        "fiber": 6.2
+      },
+      "insa": {
+        "code": "536",
+        "name": "Grão-de-bico, demolhado, cozido"
+      },
+      "package": {
+        "grams": 240,
+        "name": "lata"
+      },
+      "note": "Peso escorrido. Valores do grão cozido em casa, parecidos com os do grão de lata."
+    },
+    {
+      "key": "feijao-encarnado-cozido",
+      "name": "Feijão encarnado cozido (lata)",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 90,
+        "protein": 6.2,
+        "carbohydrates": 13.8,
+        "fat": 0.1,
+        "fiber": 4
+      },
+      "insa": {
+        "code": "240002",
+        "name": "Feijão encarnado, seco, demolhado, cozido"
+      },
+      "package": {
+        "grams": 240,
+        "name": "lata"
+      },
+      "note": "Peso escorrido. Valores do feijão cozido em casa, parecidos com os do feijão de lata."
+    },
+    {
+      "key": "feijao-frade-cozido",
+      "name": "Feijão-frade cozido (lata)",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 123,
+        "protein": 8.8,
+        "carbohydrates": 18.1,
+        "fat": 0.7,
+        "fiber": 4.7
+      },
+      "insa": {
+        "code": "530",
+        "name": "Feijão frade, seco, demolhado, cozido"
+      },
+      "package": {
+        "grams": 240,
+        "name": "lata"
+      },
+      "note": "Peso escorrido. Valores do feijão cozido em casa, parecidos com os do feijão de lata."
+    },
+    {
+      "key": "feijao-branco-cozido",
+      "name": "Feijão branco cozido (lata)",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 102,
+        "protein": 6.5,
+        "carbohydrates": 14.6,
+        "fat": 0.6,
+        "fiber": 6.5
+      },
+      "insa": {
+        "code": "532",
+        "name": "Feijão branco, demolhado, cozido"
+      },
+      "package": {
+        "grams": 240,
+        "name": "lata"
+      },
+      "note": "Peso escorrido. Valores do feijão cozido em casa, parecidos com os do feijão de lata."
+    },
+    {
+      "key": "atum-lata",
+      "name": "Atum em lata (em óleo)",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 214,
+        "protein": 24.3,
+        "carbohydrates": 0,
+        "fat": 13,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "814",
+        "name": "Atum conserva em óleo"
+      },
+      "package": {
+        "grams": 80,
+        "name": "lata"
+      },
+      "note": "Peso escorrido. O atum ao natural tem menos gordura e menos calorias."
+    },
+    {
+      "key": "milho-doce",
+      "name": "Milho doce (lata)",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 110,
+        "protein": 2.9,
+        "carbohydrates": 18.4,
+        "fat": 1.9,
+        "fiber": 3.7
+      },
+      "insa": {
+        "code": "1900000083",
+        "name": "Milho doce em conserva"
+      },
+      "package": {
+        "grams": 140,
+        "name": "lata"
+      },
+      "note": "Peso escorrido."
+    },
+    {
+      "key": "tomate-pelado",
+      "name": "Tomate pelado (lata)",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 21,
+        "protein": 1,
+        "carbohydrates": 3.2,
+        "fat": 0.3,
+        "fiber": 0.9
+      },
+      "insa": {
+        "code": "616",
+        "name": "Tomate em conserva ao natural"
+      },
+      "package": {
+        "grams": 400,
+        "name": "lata"
+      }
+    },
+    {
+      "key": "concentrado-tomate",
+      "name": "Concentrado de tomate",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 82,
+        "protein": 3.7,
+        "carbohydrates": 14.3,
+        "fat": 0.3,
+        "fiber": 3.9
+      },
+      "insa": {
+        "code": "1900000080",
+        "name": "Tomate concentrado"
+      },
+      "package": {
+        "grams": 140,
+        "name": "embalagem"
+      }
+    },
+    {
+      "key": "azeitonas",
+      "name": "Azeitonas",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 164,
+        "protein": 1.3,
+        "carbohydrates": 0,
+        "fat": 16.8,
+        "fiber": 4
+      },
+      "insa": {
+        "code": "703",
+        "name": "Azeitona"
+      },
+      "package": {
+        "grams": 150,
+        "name": "frasco"
+      }
+    },
+    {
+      "key": "leite-coco",
+      "name": "Leite de coco (lata)",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 185,
+        "protein": 2,
+        "carbohydrates": 2.8,
+        "fat": 18.4,
+        "fiber": 0
+      },
+      "gramsPerMilliliter": 0.97,
+      "insa": {
+        "code": "1205",
+        "name": "Leite de coco, enlatado"
+      },
+      "package": {
+        "grams": 390,
+        "name": "lata"
+      }
+    },
+    {
+      "key": "molho-soja",
+      "name": "Molho de soja",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 89,
+        "protein": 4.7,
+        "carbohydrates": 17.3,
+        "fat": 0,
+        "fiber": 0.8
+      },
+      "gramsPerMilliliter": 1.17,
+      "insa": {
+        "code": "2120000007",
+        "name": "Molho de soja"
+      },
+      "package": {
+        "grams": 175,
+        "name": "garrafa"
+      }
+    },
+    {
+      "key": "mostarda",
+      "name": "Mostarda",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 158,
+        "protein": 5.7,
+        "carbohydrates": 18.5,
+        "fat": 6.4,
+        "fiber": 1.7
+      },
+      "insa": {
+        "code": "1210",
+        "name": "Condimento de mostarda"
+      },
+      "package": {
+        "grams": 200,
+        "name": "frasco"
+      }
+    },
+    {
+      "key": "vinagre",
+      "name": "Vinagre",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 22,
+        "protein": 0.3,
+        "carbohydrates": 0.6,
+        "fat": 0,
+        "fiber": 0
+      },
+      "gramsPerMilliliter": 1.01,
+      "insa": {
+        "code": "314",
+        "name": "Vinagre"
+      },
+      "package": {
+        "grams": 760,
+        "name": "garrafa"
+      }
+    },
+    {
+      "key": "azeite",
+      "name": "Azeite",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 899,
+        "protein": 0,
+        "carbohydrates": 0,
+        "fat": 99.9,
+        "fiber": 0
+      },
+      "gramsPerMilliliter": 0.91,
+      "insa": {
+        "code": "395",
+        "name": "Azeite (4 marcas)"
+      },
+      "package": {
+        "grams": 680,
+        "name": "garrafa"
+      }
+    },
+    {
+      "key": "manteiga-amendoim",
+      "name": "Manteiga de amendoim",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 622,
+        "protein": 27.3,
+        "carbohydrates": 6,
+        "fat": 51,
+        "fiber": 15
+      },
+      "insa": {
+        "code": "700",
+        "name": "Amendoim, miolo, torrado sem sal"
+      },
+      "package": {
+        "grams": 350,
+        "name": "frasco"
+      },
+      "note": "O INSA não tem manteiga de amendoim: usa-se o amendoim torrado sem sal, que corresponde à manteiga 100 % amendoim."
+    },
+    {
+      "key": "amendoa",
+      "name": "Amêndoa",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 643,
+        "protein": 21.6,
+        "carbohydrates": 7.2,
+        "fat": 56,
+        "fiber": 12
+      },
+      "insa": {
+        "code": "697",
+        "name": "Amêndoa, miolo, com pele"
+      },
+      "package": {
+        "grams": 200,
+        "name": "saco"
+      }
+    },
+    {
+      "key": "noz",
+      "name": "Noz",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 699,
+        "protein": 16.7,
+        "carbohydrates": 3.6,
+        "fat": 67.5,
+        "fiber": 5.2
+      },
+      "insa": {
+        "code": "708",
+        "name": "Noz, miolo"
+      },
+      "package": {
+        "grams": 200,
+        "name": "saco"
+      }
+    },
+    {
+      "key": "caju",
+      "name": "Castanha de caju",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 613,
+        "protein": 19.6,
+        "carbohydrates": 19.4,
+        "fat": 50,
+        "fiber": 3.3
+      },
+      "insa": {
+        "code": "1900000052",
+        "name": "Castanha de caju torrada, sem sal"
+      },
+      "package": {
+        "grams": 200,
+        "name": "saco"
+      }
+    },
+    {
+      "key": "tremocos",
+      "name": "Tremoços",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 115,
+        "protein": 15.7,
+        "carbohydrates": 3.7,
+        "fat": 2.4,
+        "fiber": 7.9
+      },
+      "insa": {
+        "code": "548",
+        "name": "Tremoço, cozido e salgado"
+      },
+      "package": {
+        "grams": 300,
+        "name": "frasco"
+      }
+    },
+    {
+      "key": "sal",
+      "name": "Sal",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 0,
+        "protein": 0,
+        "carbohydrates": 0,
+        "fat": 0,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "972",
+        "name": "Sal"
+      }
+    },
+    {
+      "key": "pimenta",
+      "name": "Pimenta moída",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 273,
+        "protein": 10.7,
+        "carbohydrates": 38.3,
+        "fat": 2.7,
+        "fiber": 26.5
+      },
+      "insa": {
+        "code": "961",
+        "name": "Pimenta moída"
+      }
+    },
+    {
+      "key": "caril",
+      "name": "Caril em pó",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 342,
+        "protein": 12.7,
+        "carbohydrates": 25.2,
+        "fat": 13.8,
+        "fiber": 33.2
+      },
+      "insa": {
+        "code": "1193",
+        "name": "Caril em pó"
+      }
+    },
+    {
+      "key": "cominhos",
+      "name": "Cominhos",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 427,
+        "protein": 18,
+        "carbohydrates": 34,
+        "fat": 22,
+        "fiber": 10.5
+      },
+      "insa": {
+        "code": "1900000045",
+        "name": "Cominhos"
+      }
+    },
+    {
+      "key": "colorau",
+      "name": "Colorau",
+      "section": "pantry",
+      "nutritionPer100g": {
+        "energyKcal": 358,
+        "protein": 14.8,
+        "carbohydrates": 35,
+        "fat": 13,
+        "fiber": 20.9
+      },
+      "insa": {
+        "code": "1197",
+        "name": "Colorau"
+      }
+    },
+    {
+      "key": "louro",
+      "name": "Louro",
+      "section": "pantry",
+      "note": "Não existe na tabela do INSA. Usa-se q.b., por isso não conta para a nutrição."
+    },
+    {
+      "key": "brocolos",
+      "name": "Brócolos",
+      "section": "frozen",
+      "nutritionPer100g": {
+        "energyKcal": 32,
+        "protein": 3.4,
+        "carbohydrates": 1.5,
+        "fat": 0.8,
+        "fiber": 2.6
+      },
+      "insa": {
+        "code": "550",
+        "name": "Brócolos crus"
+      },
+      "package": {
+        "grams": 750,
+        "name": "saco"
+      }
+    },
+    {
+      "key": "espinafres",
+      "name": "Espinafres",
+      "section": "frozen",
+      "nutritionPer100g": {
+        "energyKcal": 27,
+        "protein": 2.6,
+        "carbohydrates": 0.8,
+        "fat": 0.9,
+        "fiber": 2.6
+      },
+      "insa": {
+        "code": "608",
+        "name": "Espinafres crus"
+      },
+      "package": {
+        "grams": 750,
+        "name": "saco"
+      }
+    },
+    {
+      "key": "feijao-verde",
+      "name": "Feijão-verde",
+      "section": "frozen",
+      "nutritionPer100g": {
+        "energyKcal": 32,
+        "protein": 1.9,
+        "carbohydrates": 3.8,
+        "fat": 0.3,
+        "fiber": 3
+      },
+      "insa": {
+        "code": "577",
+        "name": "Feijão-verde fresco cru"
+      },
+      "package": {
+        "grams": 750,
+        "name": "saco"
+      }
+    },
+    {
+      "key": "ervilhas",
+      "name": "Ervilhas",
+      "section": "frozen",
+      "nutritionPer100g": {
+        "energyKcal": 68,
+        "protein": 5.3,
+        "carbohydrates": 7,
+        "fat": 0.5,
+        "fiber": 7
+      },
+      "insa": {
+        "code": "573",
+        "name": "Ervilhas, grão, congeladas cruas"
+      },
+      "package": {
+        "grams": 750,
+        "name": "saco"
+      }
+    },
+    {
+      "key": "pescada",
+      "name": "Pescada",
+      "section": "frozen",
+      "nutritionPer100g": {
+        "energyKcal": 83,
+        "protein": 17.6,
+        "carbohydrates": 0,
+        "fat": 1.4,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "966",
+        "name": "Pescada crua (valor médio)"
+      },
+      "package": {
+        "grams": 800,
+        "name": "embalagem"
+      }
+    },
+    {
+      "key": "bacalhau-demolhado",
+      "name": "Bacalhau demolhado",
+      "section": "frozen",
+      "nutritionPer100g": {
+        "energyKcal": 80,
+        "protein": 19,
+        "carbohydrates": 0,
+        "fat": 0.4,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "804",
+        "name": "Bacalhau seco e salgado, demolhado cru"
+      },
+      "package": {
+        "grams": 800,
+        "name": "embalagem"
+      }
+    },
+    {
+      "key": "camarao",
+      "name": "Camarão descascado",
+      "section": "frozen",
+      "nutritionPer100g": {
+        "energyKcal": 77,
+        "protein": 17.6,
+        "carbohydrates": 0.3,
+        "fat": 0.6,
+        "fiber": 0
+      },
+      "insa": {
+        "code": "969",
+        "name": "Camarão cru"
+      },
+      "package": {
+        "grams": 400,
+        "name": "embalagem"
+      }
+    }
+  ]
+}

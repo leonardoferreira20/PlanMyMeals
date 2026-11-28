@@ -1,0 +1,1413 @@
+{
+  "recipes": [
+    {
+      "key": "ovos-mexidos-torrada",
+      "name": "Ovos mexidos com torrada de pão de mistura",
+      "category": "breakfast",
+      "mealTypes": ["breakfast"],
+      "servings": 1,
+      "prepMinutes": 10,
+      "packable": false,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "ovo", "amount": 2, "unit": "piece" },
+        { "food": "pao-mistura", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 5, "unit": "milliliter" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Bate os ovos com uma pitada de sal e pimenta.",
+        "Aquece o azeite numa frigideira antiaderente em lume brando, junta os ovos e mexe devagar até ficarem cremosos, cerca de 3 minutos.",
+        "Torra o pão e serve com os ovos."
+      ]
+    },
+    {
+      "key": "omelete-fiambre-peru",
+      "name": "Omelete de fiambre de peru",
+      "category": "breakfast",
+      "mealTypes": ["breakfast"],
+      "servings": 1,
+      "prepMinutes": 10,
+      "packable": false,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "ovo", "amount": 2, "unit": "piece" },
+        { "food": "fiambre-peru", "amount": 3, "unit": "piece" },
+        { "food": "pao-mistura", "amount": 1, "unit": "piece" },
+        { "food": "azeite", "amount": 5, "unit": "milliliter" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Bate os ovos com pimenta (o fiambre já leva sal) e corta o fiambre em tiras.",
+        "Aquece o azeite numa frigideira antiaderente, deita os ovos e espalha o fiambre por cima.",
+        "Quando a base estiver firme, dobra a omelete ao meio e deixa mais 1 minuto.",
+        "Serve com o pão torrado."
+      ]
+    },
+    {
+      "key": "tosta-mista",
+      "name": "Tosta mista de fiambre de peru e queijo flamengo",
+      "category": "breakfast",
+      "mealTypes": ["breakfast", "snack"],
+      "servings": 1,
+      "prepMinutes": 10,
+      "packable": false,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "pao-forma", "amount": 2, "unit": "piece" },
+        { "food": "fiambre-peru", "amount": 2, "unit": "piece" },
+        { "food": "queijo-flamengo", "amount": 1, "unit": "piece" },
+        { "food": "manteiga", "amount": 5, "unit": "gram" }
+      ],
+      "steps": [
+        "Recheia o pão com o fiambre e o queijo.",
+        "Barra o lado de fora das fatias com a manteiga.",
+        "Torra numa tostadeira ou numa frigideira em lume médio, 2 a 3 minutos de cada lado, até o queijo derreter."
+      ]
+    },
+    {
+      "key": "croissant-misto",
+      "name": "Croissant com fiambre de peru e queijo flamengo",
+      "category": "breakfast",
+      "mealTypes": ["breakfast", "snack"],
+      "servings": 1,
+      "prepMinutes": 5,
+      "packable": true,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "croissant", "amount": 1, "unit": "piece" },
+        { "food": "fiambre-peru", "amount": 2, "unit": "piece" },
+        { "food": "queijo-flamengo", "amount": 1, "unit": "piece" }
+      ],
+      "steps": [
+        "Abre o croissant ao meio e recheia com o fiambre e o queijo.",
+        "Se quiseres, aquece 1 minuto no forno ou na tostadeira."
+      ]
+    },
+    {
+      "key": "wrap-ovos-fiambre",
+      "name": "Wrap de ovos mexidos e fiambre de peru",
+      "category": "breakfast",
+      "mealTypes": ["breakfast"],
+      "servings": 1,
+      "prepMinutes": 10,
+      "packable": true,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "tortilha-trigo", "amount": 1, "unit": "piece" },
+        { "food": "ovo", "amount": 2, "unit": "piece" },
+        { "food": "fiambre-peru", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 5, "unit": "milliliter" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Bate os ovos com pimenta e corta o fiambre em tiras.",
+        "Aquece o azeite numa frigideira antiaderente e faz os ovos mexidos com o fiambre, 2 a 3 minutos.",
+        "Aquece a tortilha uns segundos na frigideira, recheia com os ovos e enrola."
+      ]
+    },
+    {
+      "key": "torrada-humus-ovo",
+      "name": "Torrada com húmus e ovo cozido",
+      "category": "breakfast",
+      "mealTypes": ["breakfast"],
+      "servings": 1,
+      "prepMinutes": 10,
+      "packable": false,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "pao-mistura", "amount": 2, "unit": "piece" },
+        { "food": "humus", "amount": 30, "unit": "gram" },
+        { "food": "ovo", "amount": 2, "unit": "piece" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze os ovos em água a ferver durante 9 minutos e passa-os por água fria.",
+        "Torra o pão e barra-o com o húmus.",
+        "Põe por cima os ovos às rodelas e tempera com pimenta."
+      ]
+    },
+    {
+      "key": "torrada-salmao-fumado-ovo",
+      "name": "Torrada com salmão fumado e ovo mexido",
+      "category": "breakfast",
+      "mealTypes": ["breakfast"],
+      "servings": 1,
+      "prepMinutes": 10,
+      "packable": false,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "pao-mistura", "amount": 2, "unit": "piece" },
+        { "food": "salmao-fumado", "amount": 50, "unit": "gram" },
+        { "food": "ovo", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 5, "unit": "milliliter" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Bate os ovos com pimenta (o salmão já é salgado).",
+        "Aquece o azeite numa frigideira antiaderente em lume brando e mexe os ovos até ficarem cremosos.",
+        "Torra o pão e serve com os ovos e o salmão fumado por cima."
+      ]
+    },
+    {
+      "key": "pao-manteiga-amendoim-maca",
+      "name": "Pão de mistura com manteiga de amendoim e maçã",
+      "category": "breakfast",
+      "mealTypes": ["breakfast"],
+      "servings": 1,
+      "prepMinutes": 5,
+      "packable": true,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "pao-mistura", "amount": 2, "unit": "piece" },
+        { "food": "manteiga-amendoim", "amount": 20, "unit": "gram" },
+        { "food": "maca", "amount": 1, "unit": "piece" }
+      ],
+      "steps": [
+        "Torra o pão, se quiseres, e barra com a manteiga de amendoim.",
+        "Corta a maçã em fatias finas e põe-nas por cima, ou come-a à parte."
+      ]
+    },
+    {
+      "key": "sandes-peru-ovo",
+      "name": "Sandes de peito de peru e ovo cozido",
+      "category": "breakfast",
+      "mealTypes": ["breakfast"],
+      "servings": 1,
+      "prepMinutes": 12,
+      "packable": true,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "pao-mistura", "amount": 2, "unit": "piece" },
+        { "food": "fiambre-peru", "amount": 3, "unit": "piece" },
+        { "food": "ovo", "amount": 1, "unit": "piece" },
+        { "food": "alface", "amount": 20, "unit": "gram" }
+      ],
+      "steps": [
+        "Coze o ovo em água a ferver durante 9 minutos, passa-o por água fria e corta-o às rodelas.",
+        "Recheia o pão com o peito de peru, o ovo e a alface."
+      ]
+    },
+    {
+      "key": "maca-manteiga-amendoim",
+      "name": "Maçã com manteiga de amendoim",
+      "category": "snack",
+      "mealTypes": ["snack"],
+      "servings": 1,
+      "prepMinutes": 2,
+      "packable": true,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "maca", "amount": 1, "unit": "piece" },
+        { "food": "manteiga-amendoim", "amount": 15, "unit": "gram" }
+      ],
+      "steps": [
+        "Corta a maçã em gomos e serve com a manteiga de amendoim para molhar."
+      ]
+    },
+    {
+      "key": "ovos-cozidos-cenoura",
+      "name": "Ovos cozidos com palitos de cenoura",
+      "category": "snack",
+      "mealTypes": ["snack", "supper"],
+      "servings": 1,
+      "prepMinutes": 12,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": false,
+      "ingredients": [
+        { "food": "ovo", "amount": 2, "unit": "piece" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze os ovos em água a ferver durante 9 minutos e passa-os por água fria. Podes cozer vários de uma vez: com casca, aguentam 3 dias no frigorífico.",
+        "Descasca a cenoura e corta-a em palitos.",
+        "Descasca os ovos e tempera com uma pitada de sal."
+      ]
+    },
+    {
+      "key": "tremocos",
+      "name": "Tremoços",
+      "category": "snack",
+      "mealTypes": ["snack", "supper"],
+      "servings": 1,
+      "prepMinutes": 2,
+      "packable": true,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "tremocos", "amount": 80, "unit": "gram" }
+      ],
+      "steps": [
+        "Passa os tremoços por água para tirar algum sal e serve numa taça."
+      ]
+    },
+    {
+      "key": "sandes-atum-alface",
+      "name": "Sandes de atum com alface",
+      "category": "snack",
+      "mealTypes": ["snack"],
+      "servings": 1,
+      "prepMinutes": 5,
+      "packable": true,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "pao-mistura", "amount": 2, "unit": "piece" },
+        { "food": "atum-lata", "amount": 50, "unit": "gram" },
+        { "food": "alface", "amount": 20, "unit": "gram" }
+      ],
+      "steps": [
+        "Escorre bem o atum e desfaz com um garfo.",
+        "Recheia o pão com o atum e a alface."
+      ]
+    },
+    {
+      "key": "sandes-peru-alface",
+      "name": "Sandes de peito de peru com alface",
+      "category": "snack",
+      "mealTypes": ["snack"],
+      "servings": 1,
+      "prepMinutes": 5,
+      "packable": true,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "pao-mistura", "amount": 2, "unit": "piece" },
+        { "food": "fiambre-peru", "amount": 3, "unit": "piece" },
+        { "food": "alface", "amount": 20, "unit": "gram" }
+      ],
+      "steps": [
+        "Lava e seca a alface.",
+        "Recheia o pão com o peito de peru e a alface."
+      ]
+    },
+    {
+      "key": "humus-palitos-cenoura-pimento",
+      "name": "Húmus com palitos de cenoura e pimento",
+      "category": "snack",
+      "mealTypes": ["snack", "supper"],
+      "servings": 1,
+      "prepMinutes": 5,
+      "packable": true,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "humus", "amount": 60, "unit": "gram" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "pimento", "amount": 100, "unit": "gram" }
+      ],
+      "steps": [
+        "Descasca a cenoura e corta a cenoura e o pimento em palitos.",
+        "Serve com o húmus para molhar."
+      ]
+    },
+    {
+      "key": "frutos-secos-fruta",
+      "name": "Frutos secos e uma peça de fruta",
+      "category": "snack",
+      "mealTypes": ["snack", "supper"],
+      "servings": 1,
+      "prepMinutes": 2,
+      "packable": true,
+      "fridgeDays": 0,
+      "freezable": false,
+      "ingredients": [
+        { "food": "amendoa", "amount": 10, "unit": "gram" },
+        { "food": "noz", "amount": 10, "unit": "gram" },
+        { "food": "caju", "amount": 10, "unit": "gram" },
+        { "food": "pera", "amount": 1, "unit": "piece" }
+      ],
+      "steps": [
+        "Junta as amêndoas, as nozes e os cajus numa taça (cerca de um punhado).",
+        "Acompanha com a pera ou outra peça de fruta: uma maçã, uma laranja, duas tangerinas ou um quivi."
+      ]
+    },
+    {
+      "key": "wrap-frango-alface",
+      "name": "Wrap de frango com alface",
+      "category": "snack",
+      "mealTypes": ["snack"],
+      "servings": 1,
+      "prepMinutes": 10,
+      "packable": true,
+      "fridgeDays": 1,
+      "freezable": false,
+      "ingredients": [
+        { "food": "tortilha-trigo", "amount": 1, "unit": "piece" },
+        { "food": "peito-frango", "amount": 80, "unit": "gram" },
+        { "food": "alface", "amount": 20, "unit": "gram" },
+        { "food": "mostarda", "amount": 5, "unit": "gram" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Aproveita frango grelhado que tenha sobrado. Se não houver, tempera o peito de frango com sal e grelha-o 5 a 6 minutos de cada lado.",
+        "Corta o frango em tiras.",
+        "Barra a tortilha com a mostarda, junta a alface e o frango e enrola bem."
+      ]
+    },
+    {
+      "key": "frango-grelhado-arroz-brocolos",
+      "name": "Frango grelhado com arroz e brócolos",
+      "category": "poultry",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 25,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "peito-frango", "amount": 300, "unit": "gram" },
+        { "food": "arroz-agulha", "amount": 140, "unit": "gram" },
+        { "food": "brocolos", "amount": 300, "unit": "gram" },
+        { "food": "azeite", "amount": 15, "unit": "milliliter" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "limao", "amount": 1, "unit": "piece" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze o arroz em água com sal, cerca de 12 minutos.",
+        "Tempera o frango com o alho picado, o sumo do limão, sal e pimenta.",
+        "Grelha o frango numa frigideira com um fio de azeite, 5 a 6 minutos de cada lado.",
+        "Coze os brócolos ao vapor ou no micro-ondas, 5 a 6 minutos, e tempera-os com o resto do azeite.",
+        "Serve ou divide por duas marmitas."
+      ]
+    },
+    {
+      "key": "salteado-frango-legumes-arroz",
+      "name": "Salteado de frango com legumes e arroz",
+      "category": "poultry",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 20,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": false,
+      "ingredients": [
+        { "food": "peito-frango", "amount": 300, "unit": "gram" },
+        { "food": "arroz-agulha", "amount": 140, "unit": "gram" },
+        { "food": "pimento", "amount": 1, "unit": "piece" },
+        { "food": "brocolos", "amount": 200, "unit": "gram" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "molho-soja", "amount": 30, "unit": "milliliter" },
+        { "food": "azeite", "amount": 15, "unit": "milliliter" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze o arroz em água com sal, cerca de 12 minutos.",
+        "Corta o frango em tiras e os legumes em tiras finas.",
+        "Salteia o frango no azeite bem quente até alourar, cerca de 5 minutos, e reserva.",
+        "Na mesma frigideira, salteia a cebola, o alho, a cenoura, o pimento e os brócolos durante 5 minutos, sem os deixar amolecer.",
+        "Junta o frango e o molho de soja, envolve durante 1 minuto e serve com o arroz."
+      ]
+    },
+    {
+      "key": "caril-frango-arroz-basmati",
+      "name": "Caril de frango com arroz basmati",
+      "category": "poultry",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 30,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "peito-frango", "amount": 300, "unit": "gram" },
+        { "food": "arroz-basmati", "amount": 140, "unit": "gram" },
+        { "food": "leite-coco", "amount": 100, "unit": "milliliter" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 10, "unit": "milliliter" },
+        { "food": "caril", "unit": "toTaste" },
+        { "food": "coentros", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Lava o arroz basmati e coze-o em água com sal, cerca de 10 minutos.",
+        "Corta o frango em cubos e tempera com sal.",
+        "Refoga a cebola e o alho picados no azeite durante 3 minutos, junta o frango e deixa alourar.",
+        "Junta uma colher de sopa de caril e o leite de coco e deixa apurar em lume brando durante 10 minutos.",
+        "Polvilha com coentros picados e serve com o arroz."
+      ]
+    },
+    {
+      "key": "arroz-de-frango",
+      "name": "Arroz de frango",
+      "category": "poultry",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 30,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "peito-frango", "amount": 300, "unit": "gram" },
+        { "food": "arroz-agulha", "amount": 140, "unit": "gram" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "ervilhas", "amount": 100, "unit": "gram" },
+        { "food": "azeite", "amount": 15, "unit": "milliliter" },
+        { "food": "colorau", "unit": "toTaste" },
+        { "food": "louro", "unit": "toTaste" },
+        { "food": "salsa", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Corta o frango em cubos e tempera com sal e colorau.",
+        "Refoga a cebola e o alho picados no azeite com o louro durante 3 minutos, junta o frango e deixa alourar.",
+        "Junta a cenoura às rodelas, o arroz e 350 ml de água a ferver. Tempera com sal.",
+        "Coze em lume brando durante 12 minutos e junta as ervilhas nos últimos 5.",
+        "Polvilha com salsa picada e serve."
+      ]
+    },
+    {
+      "key": "wraps-frango-pimentos",
+      "name": "Wraps de frango com pimentos",
+      "category": "poultry",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 20,
+      "packable": true,
+      "fridgeDays": 2,
+      "freezable": false,
+      "ingredients": [
+        { "food": "tortilha-trigo", "amount": 4, "unit": "piece" },
+        { "food": "peito-frango", "amount": 300, "unit": "gram" },
+        { "food": "pimento", "amount": 2, "unit": "piece" },
+        { "food": "cebola-roxa", "amount": 1, "unit": "piece" },
+        { "food": "alface", "amount": 60, "unit": "gram" },
+        { "food": "azeite", "amount": 10, "unit": "milliliter" },
+        { "food": "cominhos", "unit": "toTaste" },
+        { "food": "colorau", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Corta o frango e os pimentos em tiras e a cebola roxa em meias-luas.",
+        "Tempera o frango com sal, cominhos e colorau.",
+        "Salteia o frango no azeite bem quente durante 5 minutos, junta os pimentos e a cebola e deixa mais 5 minutos.",
+        "Aquece as tortilhas, recheia com o frango, os pimentos e a alface e enrola.",
+        "Para a marmita, leva o recheio e as tortilhas em separado e monta na hora."
+      ]
+    },
+    {
+      "key": "bifes-peru-cogumelos-batata-doce",
+      "name": "Bifes de peru com cogumelos e batata-doce",
+      "category": "poultry",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 25,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": false,
+      "ingredients": [
+        { "food": "peito-peru", "amount": 300, "unit": "gram" },
+        { "food": "batata-doce", "amount": 400, "unit": "gram" },
+        { "food": "cogumelos", "amount": 250, "unit": "gram" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 15, "unit": "milliliter" },
+        { "food": "salsa", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Descasca a batata-doce, corta-a em cubos e coze-a em água com sal durante 12 a 15 minutos (ou 8 minutos no micro-ondas, tapada).",
+        "Tempera os bifes de peru com sal e pimenta e grelha-os numa frigideira com metade do azeite, 3 a 4 minutos de cada lado.",
+        "Na mesma frigideira, salteia os cogumelos laminados com o alho picado e o resto do azeite durante 5 minutos.",
+        "Serve os bifes com os cogumelos por cima, a batata-doce e salsa picada."
+      ]
+    },
+    {
+      "key": "espetadas-peru-arroz-legumes",
+      "name": "Espetadas de peru com arroz de legumes",
+      "category": "poultry",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 25,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": false,
+      "ingredients": [
+        { "food": "peito-peru", "amount": 300, "unit": "gram" },
+        { "food": "pimento", "amount": 1, "unit": "piece" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 1, "unit": "piece" },
+        { "food": "arroz-agulha", "amount": 140, "unit": "gram" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "ervilhas", "amount": 100, "unit": "gram" },
+        { "food": "azeite", "amount": 15, "unit": "milliliter" },
+        { "food": "colorau", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Corta o peru em cubos e tempera com sal, colorau e o alho picado.",
+        "Enfia o peru nos espetos, alternando com o pimento e a cebola em pedaços.",
+        "Coze o arroz em água com sal; aos 7 minutos junta a cenoura em cubos pequenos e as ervilhas e deixa mais 5 minutos.",
+        "Grelha as espetadas numa grelhadora ou frigideira com o azeite durante 10 a 12 minutos, virando-as.",
+        "Serve as espetadas com o arroz de legumes."
+      ]
+    },
+    {
+      "key": "almondegas-peru-esparguete",
+      "name": "Almôndegas de peru com esparguete e molho de tomate",
+      "category": "poultry",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 30,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "carne-picada-peru", "amount": 300, "unit": "gram" },
+        { "food": "ovo", "amount": 1, "unit": "piece" },
+        { "food": "pao-ralado", "amount": 20, "unit": "gram" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "tomate-pelado", "amount": 400, "unit": "gram" },
+        { "food": "concentrado-tomate", "amount": 20, "unit": "gram" },
+        { "food": "azeite", "amount": 15, "unit": "milliliter" },
+        { "food": "esparguete", "amount": 140, "unit": "gram" },
+        { "food": "salsa", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Mistura a carne picada com o ovo, o pão ralado, um dente de alho picado, salsa, sal e pimenta e faz bolinhas do tamanho de uma noz.",
+        "Aloura as almôndegas em metade do azeite durante 5 minutos e reserva.",
+        "Refoga a cebola e o outro dente de alho picados no resto do azeite, junta o tomate pelado esmagado e o concentrado e deixa ferver 5 minutos.",
+        "Junta as almôndegas ao molho e deixa cozinhar em lume brando durante 10 minutos.",
+        "Entretanto, coze o esparguete em água com sal e serve com as almôndegas e o molho."
+      ]
+    },
+    {
+      "key": "esparguete-bolonhesa",
+      "name": "Esparguete à bolonhesa",
+      "category": "beefAndPork",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 30,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "carne-picada-vaca", "amount": 300, "unit": "gram" },
+        { "food": "tomate-pelado", "amount": 400, "unit": "gram" },
+        { "food": "concentrado-tomate", "amount": 20, "unit": "gram" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 10, "unit": "milliliter" },
+        { "food": "esparguete", "amount": 140, "unit": "gram" },
+        { "food": "louro", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Refoga a cebola, a cenoura e o alho bem picados no azeite com o louro durante 5 minutos.",
+        "Junta a carne picada magra e deixa alourar durante 5 minutos, mexendo para a soltar. Tempera com sal e pimenta.",
+        "Junta o tomate pelado esmagado e o concentrado e deixa apurar em lume brando durante 15 minutos.",
+        "Entretanto, coze o esparguete em água com sal e serve com o molho."
+      ]
+    },
+    {
+      "key": "chili-com-carne",
+      "name": "Chili com carne e feijão",
+      "category": "beefAndPork",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 30,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "carne-picada-vaca", "amount": 300, "unit": "gram" },
+        { "food": "feijao-encarnado-cozido", "amount": 250, "unit": "gram" },
+        { "food": "tomate-pelado", "amount": 400, "unit": "gram" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "pimento", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 10, "unit": "milliliter" },
+        { "food": "cominhos", "unit": "toTaste" },
+        { "food": "colorau", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Refoga a cebola, o alho e o pimento picados no azeite durante 5 minutos.",
+        "Junta a carne picada e deixa alourar, mexendo para a soltar. Tempera com sal e uma colher de chá de cominhos e outra de colorau.",
+        "Junta o tomate pelado esmagado e deixa apurar durante 10 minutos.",
+        "Junta o feijão escorrido e deixa mais 5 minutos."
+      ]
+    },
+    {
+      "key": "massa-carne-picada-cogumelos-ervilhas",
+      "name": "Massa com carne picada, cogumelos e ervilhas",
+      "category": "beefAndPork",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 20,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "carne-picada-vaca", "amount": 300, "unit": "gram" },
+        { "food": "massa-curta", "amount": 120, "unit": "gram" },
+        { "food": "cogumelos", "amount": 200, "unit": "gram" },
+        { "food": "ervilhas", "amount": 150, "unit": "gram" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 10, "unit": "milliliter" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze a massa em água com sal, segundo as instruções da embalagem.",
+        "Refoga a cebola e o alho picados no azeite durante 3 minutos, junta a carne picada e deixa alourar, mexendo para a soltar.",
+        "Junta os cogumelos laminados e as ervilhas, tempera com sal e pimenta e deixa cozinhar durante 8 minutos.",
+        "Envolve a massa escorrida no preparado e serve."
+      ]
+    },
+    {
+      "key": "febras-arroz-feijao-salada",
+      "name": "Febras grelhadas com arroz de feijão e salada",
+      "category": "beefAndPork",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 30,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": false,
+      "ingredients": [
+        { "food": "lombo-porco", "amount": 300, "unit": "gram" },
+        { "food": "arroz-agulha", "amount": 120, "unit": "gram" },
+        { "food": "feijao-encarnado-cozido", "amount": 150, "unit": "gram" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 3, "unit": "piece" },
+        { "food": "azeite", "amount": 15, "unit": "milliliter" },
+        { "food": "alface", "amount": 100, "unit": "gram" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "vinagre", "amount": 10, "unit": "milliliter" },
+        { "food": "louro", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Tempera as febras com o alho picado, sal e louro.",
+        "Refoga a cebola picada em metade do azeite, junta o arroz, envolve e junta 300 ml de água a ferver. Tempera com sal e coze durante 12 minutos.",
+        "Junta o feijão escorrido ao arroz nos últimos 3 minutos.",
+        "Grelha as febras numa grelhadora ou frigideira bem quente, 3 a 4 minutos de cada lado.",
+        "Faz a salada com a alface e a cenoura ralada e tempera com o resto do azeite, o vinagre e sal. Na marmita, leva a salada à parte."
+      ]
+    },
+    {
+      "key": "bifanas-arroz-salada",
+      "name": "Bifanas no prato com arroz e salada",
+      "category": "beefAndPork",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 20,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": false,
+      "ingredients": [
+        { "food": "lombo-porco", "amount": 300, "unit": "gram" },
+        { "food": "alho", "amount": 3, "unit": "piece" },
+        { "food": "vinagre", "amount": 10, "unit": "milliliter" },
+        { "food": "azeite", "amount": 15, "unit": "milliliter" },
+        { "food": "arroz-agulha", "amount": 140, "unit": "gram" },
+        { "food": "alface", "amount": 100, "unit": "gram" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "louro", "unit": "toTaste" },
+        { "food": "colorau", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Corta o lombo em bifes finos e tempera com o alho esmagado, o louro, o colorau, metade do vinagre e sal. Deixa marinar enquanto o arroz coze.",
+        "Coze o arroz em água com sal, cerca de 12 minutos.",
+        "Frita as bifanas numa frigideira com metade do azeite, 2 minutos de cada lado, junta a marinada e deixa reduzir 1 minuto.",
+        "Faz a salada com a alface e a cenoura ralada e tempera com o resto do azeite e do vinagre. Na marmita, leva a salada à parte."
+      ]
+    },
+    {
+      "key": "bitoque-leve",
+      "name": "Bitoque leve: bife, ovo, arroz e salada",
+      "category": "beefAndPork",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 1,
+      "prepMinutes": 20,
+      "packable": false,
+      "fridgeDays": 1,
+      "freezable": false,
+      "ingredients": [
+        { "food": "bife-vaca", "amount": 150, "unit": "gram" },
+        { "food": "ovo", "amount": 1, "unit": "piece" },
+        { "food": "arroz-agulha", "amount": 70, "unit": "gram" },
+        { "food": "alface", "amount": 50, "unit": "gram" },
+        { "food": "cenoura", "amount": 0.5, "unit": "piece" },
+        { "food": "alho", "amount": 1, "unit": "piece" },
+        { "food": "azeite", "amount": 10, "unit": "milliliter" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze o arroz em água com sal, cerca de 12 minutos.",
+        "Tempera o bife com o alho esmagado, sal e pimenta e grelha-o numa frigideira bem quente com metade do azeite, 2 a 3 minutos de cada lado.",
+        "Na mesma frigideira, estrela o ovo com o resto do azeite.",
+        "Serve o bife com o ovo por cima, o arroz e a salada de alface e cenoura ralada."
+      ]
+    },
+    {
+      "key": "pescada-batata-ovo-brocolos",
+      "name": "Pescada cozida com batata, ovo e brócolos",
+      "category": "fishAndSeafood",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 25,
+      "packable": true,
+      "fridgeDays": 2,
+      "freezable": false,
+      "ingredients": [
+        { "food": "pescada", "amount": 300, "unit": "gram" },
+        { "food": "batata", "amount": 400, "unit": "gram" },
+        { "food": "ovo", "amount": 2, "unit": "piece" },
+        { "food": "brocolos", "amount": 300, "unit": "gram" },
+        { "food": "azeite", "amount": 20, "unit": "milliliter" },
+        { "food": "alho", "amount": 1, "unit": "piece" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze as batatas descascadas em água com sal durante 15 minutos; ao fim de 6 minutos, junta os ovos.",
+        "Junta a pescada nos últimos 8 minutos e os brócolos nos últimos 5.",
+        "Escorre e tempera com o azeite e o alho picado.",
+        "Serve com os ovos cozidos, ou divide por duas marmitas."
+      ]
+    },
+    {
+      "key": "salmao-batata-doce-feijao-verde",
+      "name": "Salmão com batata-doce e feijão-verde",
+      "category": "fishAndSeafood",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 25,
+      "packable": true,
+      "fridgeDays": 2,
+      "freezable": false,
+      "ingredients": [
+        { "food": "salmao", "amount": 300, "unit": "gram" },
+        { "food": "batata-doce", "amount": 300, "unit": "gram" },
+        { "food": "feijao-verde", "amount": 300, "unit": "gram" },
+        { "food": "limao", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 1, "unit": "piece" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Descasca a batata-doce, corta-a em cubos e coze-a em água com sal durante 12 a 15 minutos.",
+        "Coze o feijão-verde ao vapor ou no micro-ondas, 6 a 8 minutos.",
+        "Tempera o salmão com sal, pimenta, o alho picado e o sumo do limão e grelha-o numa frigideira antiaderente, 4 minutos de cada lado. Não precisa de gordura.",
+        "Serve ou divide por duas marmitas."
+      ]
+    },
+    {
+      "key": "bacalhau-grao-ovo",
+      "name": "Bacalhau com grão e ovo cozido",
+      "category": "fishAndSeafood",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 20,
+      "packable": true,
+      "fridgeDays": 2,
+      "freezable": false,
+      "ingredients": [
+        { "food": "bacalhau-demolhado", "amount": 300, "unit": "gram" },
+        { "food": "grao-bico-cozido", "amount": 250, "unit": "gram" },
+        { "food": "ovo", "amount": 2, "unit": "piece" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 20, "unit": "milliliter" },
+        { "food": "salsa", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze o bacalhau em água a ferver durante 8 a 10 minutos e, ao mesmo tempo, coze os ovos durante 9 minutos.",
+        "Aquece o grão escorrido na água do bacalhau, 2 minutos.",
+        "Lasca o bacalhau e junta o grão, a cebola, o alho e a salsa picados.",
+        "Tempera com o azeite e pimenta e serve com os ovos cozidos."
+      ]
+    },
+    {
+      "key": "bacalhau-bras-leve",
+      "name": "Bacalhau à Brás leve",
+      "category": "fishAndSeafood",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 25,
+      "packable": true,
+      "fridgeDays": 2,
+      "freezable": false,
+      "ingredients": [
+        { "food": "bacalhau-demolhado", "amount": 300, "unit": "gram" },
+        { "food": "batata", "amount": 300, "unit": "gram" },
+        { "food": "cebola", "amount": 2, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "ovo", "amount": 4, "unit": "piece" },
+        { "food": "azeite", "amount": 20, "unit": "milliliter" },
+        { "food": "azeitonas", "amount": 30, "unit": "gram" },
+        { "food": "salsa", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Corta a batata em palitos muito finos e aloura-os numa frigideira antiaderente com metade do azeite, mexendo, durante 10 a 12 minutos (ou na fritadeira de ar), em vez de os fritar.",
+        "Coze o bacalhau em água a ferver durante 5 minutos e desfaz em lascas.",
+        "Numa frigideira larga, aloura a cebola às meias-luas e o alho no resto do azeite e junta o bacalhau.",
+        "Junta a batata e os ovos batidos com pimenta e mexe em lume brando só até os ovos ficarem cremosos.",
+        "Serve com as azeitonas e salsa picada."
+      ]
+    },
+    {
+      "key": "arroz-de-atum",
+      "name": "Arroz de atum",
+      "category": "fishAndSeafood",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 25,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": false,
+      "ingredients": [
+        { "food": "atum-lata", "amount": 200, "unit": "gram" },
+        { "food": "arroz-agulha", "amount": 140, "unit": "gram" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "pimento", "amount": 1, "unit": "piece" },
+        { "food": "ervilhas", "amount": 100, "unit": "gram" },
+        { "food": "azeite", "amount": 10, "unit": "milliliter" },
+        { "food": "colorau", "unit": "toTaste" },
+        { "food": "louro", "unit": "toTaste" },
+        { "food": "coentros", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Refoga a cebola, o alho e o pimento picados no azeite com o louro durante 5 minutos.",
+        "Junta o arroz e uma colher de chá de colorau, envolve e junta 350 ml de água a ferver. Tempera com sal.",
+        "Coze em lume brando durante 12 minutos e junta as ervilhas nos últimos 5.",
+        "Junta o atum escorrido em lascas, envolve e polvilha com coentros picados."
+      ]
+    },
+    {
+      "key": "massa-atum-ervilhas-milho",
+      "name": "Massa com atum, ervilhas e milho",
+      "category": "fishAndSeafood",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 15,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": false,
+      "ingredients": [
+        { "food": "massa-curta", "amount": 140, "unit": "gram" },
+        { "food": "atum-lata", "amount": 200, "unit": "gram" },
+        { "food": "ervilhas", "amount": 150, "unit": "gram" },
+        { "food": "milho-doce", "amount": 100, "unit": "gram" },
+        { "food": "azeite", "amount": 10, "unit": "milliliter" },
+        { "food": "alho", "amount": 1, "unit": "piece" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze a massa em água com sal e junta as ervilhas nos últimos 4 minutos.",
+        "Escorre e envolve com o atum escorrido, o milho escorrido, o azeite e o alho picado.",
+        "Tempera com pimenta e serve quente ou fria."
+      ]
+    },
+    {
+      "key": "dourada-grelhada-batata-legumes",
+      "name": "Dourada ou robalo grelhado com batata e legumes",
+      "category": "fishAndSeafood",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 1,
+      "prepMinutes": 25,
+      "packable": false,
+      "fridgeDays": 1,
+      "freezable": false,
+      "ingredients": [
+        { "food": "dourada", "amount": 1, "unit": "piece" },
+        { "food": "batata", "amount": 150, "unit": "gram" },
+        { "food": "brocolos", "amount": 150, "unit": "gram" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "azeite", "amount": 5, "unit": "milliliter" },
+        { "food": "alho", "amount": 1, "unit": "piece" },
+        { "food": "limao", "amount": 0.5, "unit": "piece" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze as batatas em água com sal durante 15 a 20 minutos.",
+        "Tempera a dourada (ou o robalo, que fica igualmente bem) com sal e grelha-a numa grelhadora ou frigideira, 6 a 8 minutos de cada lado, conforme o tamanho.",
+        "Salteia os brócolos e a cenoura às rodelas com o azeite e o alho picado durante 6 minutos.",
+        "Serve o peixe regado com o sumo do limão, com as batatas e os legumes."
+      ]
+    },
+    {
+      "key": "massa-camarao-alho-espinafres",
+      "name": "Massa com camarão, alho e espinafres",
+      "category": "fishAndSeafood",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 20,
+      "packable": true,
+      "fridgeDays": 2,
+      "freezable": false,
+      "ingredients": [
+        { "food": "massa-curta", "amount": 140, "unit": "gram" },
+        { "food": "camarao", "amount": 300, "unit": "gram" },
+        { "food": "espinafres", "amount": 200, "unit": "gram" },
+        { "food": "alho", "amount": 4, "unit": "piece" },
+        { "food": "azeite", "amount": 20, "unit": "milliliter" },
+        { "food": "limao", "amount": 0.5, "unit": "piece" },
+        { "food": "coentros", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze a massa em água com sal.",
+        "Entretanto, aloura o alho laminado no azeite em lume brando, sem o deixar queimar.",
+        "Junta o camarão descongelado e bem escorrido e salteia 3 a 4 minutos, até ficar rosado. Junta os espinafres e deixa murchar 2 minutos.",
+        "Envolve a massa escorrida, tempera com o sumo do limão, sal e pimenta e polvilha com coentros picados."
+      ]
+    },
+    {
+      "key": "omelete-espinafres-cogumelos-salada",
+      "name": "Omelete de espinafres e cogumelos com salada",
+      "category": "eggsAndVegetarian",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 1,
+      "prepMinutes": 15,
+      "packable": false,
+      "fridgeDays": 1,
+      "freezable": false,
+      "ingredients": [
+        { "food": "ovo", "amount": 3, "unit": "piece" },
+        { "food": "espinafres", "amount": 100, "unit": "gram" },
+        { "food": "cogumelos", "amount": 100, "unit": "gram" },
+        { "food": "azeite", "amount": 10, "unit": "milliliter" },
+        { "food": "alface", "amount": 80, "unit": "gram" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "vinagre", "amount": 5, "unit": "milliliter" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Salteia os cogumelos laminados em metade do azeite durante 4 minutos, junta os espinafres e deixa murchar.",
+        "Bate os ovos com sal e pimenta e deita-os sobre os legumes, em lume brando.",
+        "Quando a base estiver firme, dobra a omelete ao meio e deixa mais 1 minuto.",
+        "Serve com a alface e a cenoura ralada temperados com o resto do azeite e o vinagre."
+      ]
+    },
+    {
+      "key": "tortilha-batata-legumes",
+      "name": "Tortilha de batata e legumes",
+      "category": "eggsAndVegetarian",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 30,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": false,
+      "ingredients": [
+        { "food": "batata", "amount": 400, "unit": "gram" },
+        { "food": "ovo", "amount": 6, "unit": "piece" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "pimento", "amount": 1, "unit": "piece" },
+        { "food": "cogumelos", "amount": 150, "unit": "gram" },
+        { "food": "azeite", "amount": 20, "unit": "milliliter" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Corta a batata em rodelas finas e coze-a no micro-ondas, tapada e com um pouco de água, durante 8 minutos (ou 10 minutos em água a ferver).",
+        "Salteia a cebola, o pimento às tiras e os cogumelos laminados em metade do azeite durante 5 minutos.",
+        "Bate os ovos com sal e junta a batata e os legumes.",
+        "Aquece o resto do azeite numa frigideira antiaderente, deita a mistura e coze em lume brando durante 8 minutos, tapada. Vira-a com a ajuda de um prato e deixa mais 3 minutos.",
+        "Come-se quente ou fria e aguenta bem na marmita."
+      ]
+    },
+    {
+      "key": "caril-grao-espinafres-arroz",
+      "name": "Caril de grão com espinafres e arroz",
+      "category": "eggsAndVegetarian",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 25,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "grao-bico-cozido", "amount": 400, "unit": "gram" },
+        { "food": "espinafres", "amount": 200, "unit": "gram" },
+        { "food": "leite-coco", "amount": 100, "unit": "milliliter" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 10, "unit": "milliliter" },
+        { "food": "arroz-basmati", "amount": 120, "unit": "gram" },
+        { "food": "caril", "unit": "toTaste" },
+        { "food": "cominhos", "unit": "toTaste" },
+        { "food": "coentros", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Lava o arroz basmati e coze-o em água com sal, cerca de 10 minutos.",
+        "Refoga a cebola e o alho picados no azeite durante 3 minutos, junta uma colher de chá de caril e outra de cominhos e mexe 30 segundos.",
+        "Junta o grão escorrido e o leite de coco e deixa apurar durante 8 minutos.",
+        "Junta os espinafres e deixa murchar 2 minutos. Tempera com sal, polvilha com coentros picados e serve com o arroz."
+      ]
+    },
+    {
+      "key": "feijao-estufado-legumes-arroz",
+      "name": "Feijão estufado com legumes e arroz",
+      "category": "eggsAndVegetarian",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 25,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "feijao-branco-cozido", "amount": 400, "unit": "gram" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "pimento", "amount": 1, "unit": "piece" },
+        { "food": "feijao-verde", "amount": 150, "unit": "gram" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 15, "unit": "milliliter" },
+        { "food": "arroz-agulha", "amount": 120, "unit": "gram" },
+        { "food": "colorau", "unit": "toTaste" },
+        { "food": "cominhos", "unit": "toTaste" },
+        { "food": "louro", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze o arroz em água com sal, cerca de 12 minutos.",
+        "Refoga a cebola e o alho picados no azeite com o louro durante 3 minutos.",
+        "Junta a cenoura, o pimento em cubos, o feijão-verde, uma colher de chá de colorau e uma pitada de cominhos e deixa estufar, tapado e com um pouco de água, durante 8 minutos.",
+        "Junta o feijão escorrido, tempera com sal e deixa apurar mais 5 minutos. Serve com o arroz."
+      ]
+    },
+    {
+      "key": "hamburgueres-grao-salada",
+      "name": "Hambúrgueres de grão com salada",
+      "category": "eggsAndVegetarian",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 25,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "grao-bico-cozido", "amount": 400, "unit": "gram" },
+        { "food": "ovo", "amount": 1, "unit": "piece" },
+        { "food": "pao-ralado", "amount": 40, "unit": "gram" },
+        { "food": "cebola", "amount": 60, "unit": "gram" },
+        { "food": "alho", "amount": 1, "unit": "piece" },
+        { "food": "azeite", "amount": 15, "unit": "milliliter" },
+        { "food": "alface", "amount": 100, "unit": "gram" },
+        { "food": "pimento", "amount": 0.5, "unit": "piece" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "vinagre", "amount": 10, "unit": "milliliter" },
+        { "food": "hortela", "unit": "toTaste" },
+        { "food": "cominhos", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Esmaga o grão escorrido com um garfo ou com a varinha mágica, deixando alguns pedaços.",
+        "Junta o ovo, o pão ralado, a cebola e o alho bem picados, hortelã picada, uma pitada de cominhos e sal. Mistura e faz 4 hambúrgueres.",
+        "Aloura-os numa frigideira antiaderente com um fio de azeite, 4 a 5 minutos de cada lado.",
+        "Serve com a alface, o pimento às tiras e a cenoura ralada, temperados com o resto do azeite, o vinagre e sal. Na marmita, leva a salada à parte."
+      ]
+    },
+    {
+      "key": "salada-grao-atum-ovo",
+      "name": "Salada de grão com atum e ovo",
+      "category": "salad",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 15,
+      "packable": true,
+      "fridgeDays": 2,
+      "freezable": false,
+      "ingredients": [
+        { "food": "grao-bico-cozido", "amount": 250, "unit": "gram" },
+        { "food": "atum-lata", "amount": 150, "unit": "gram" },
+        { "food": "ovo", "amount": 2, "unit": "piece" },
+        { "food": "cebola-roxa", "amount": 0.5, "unit": "piece" },
+        { "food": "pimento", "amount": 0.5, "unit": "piece" },
+        { "food": "azeite", "amount": 10, "unit": "milliliter" },
+        { "food": "vinagre", "amount": 10, "unit": "milliliter" },
+        { "food": "salsa", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze os ovos em água a ferver durante 9 minutos e passa-os por água fria.",
+        "Escorre o grão e o atum e pica a cebola roxa, o pimento e a salsa.",
+        "Junta tudo e tempera com o azeite, o vinagre, sal e pimenta.",
+        "Põe os ovos às rodelas por cima."
+      ]
+    },
+    {
+      "key": "salada-feijao-frade-atum",
+      "name": "Salada de feijão-frade com atum",
+      "category": "salad",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 15,
+      "packable": true,
+      "fridgeDays": 2,
+      "freezable": false,
+      "ingredients": [
+        { "food": "feijao-frade-cozido", "amount": 300, "unit": "gram" },
+        { "food": "atum-lata", "amount": 150, "unit": "gram" },
+        { "food": "cebola-roxa", "amount": 0.5, "unit": "piece" },
+        { "food": "azeite", "amount": 10, "unit": "milliliter" },
+        { "food": "vinagre", "amount": 10, "unit": "milliliter" },
+        { "food": "salsa", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Escorre o feijão-frade, passa-o por água e escorre o atum.",
+        "Pica a cebola roxa e a salsa.",
+        "Mistura tudo e tempera com o azeite, o vinagre e sal."
+      ]
+    },
+    {
+      "key": "salada-massa-frango-legumes",
+      "name": "Salada de massa com frango e legumes",
+      "category": "salad",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 20,
+      "packable": true,
+      "fridgeDays": 2,
+      "freezable": false,
+      "ingredients": [
+        { "food": "massa-curta", "amount": 140, "unit": "gram" },
+        { "food": "peito-frango", "amount": 250, "unit": "gram" },
+        { "food": "pimento", "amount": 1, "unit": "piece" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "milho-doce", "amount": 100, "unit": "gram" },
+        { "food": "azeitonas", "amount": 30, "unit": "gram" },
+        { "food": "azeite", "amount": 15, "unit": "milliliter" },
+        { "food": "vinagre", "amount": 10, "unit": "milliliter" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze a massa em água com sal, passa-a por água fria e escorre.",
+        "Tempera o frango com sal e pimenta, grelha-o 5 a 6 minutos de cada lado e corta-o em cubos.",
+        "Corta o pimento em cubos, rala a cenoura e escorre o milho.",
+        "Junta tudo com as azeitonas e tempera com o azeite e o vinagre."
+      ]
+    },
+    {
+      "key": "salada-frango-milho-ovo",
+      "name": "Salada de frango, milho e ovo",
+      "category": "salad",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 20,
+      "packable": true,
+      "fridgeDays": 2,
+      "freezable": false,
+      "ingredients": [
+        { "food": "peito-frango", "amount": 250, "unit": "gram" },
+        { "food": "milho-doce", "amount": 140, "unit": "gram" },
+        { "food": "ovo", "amount": 2, "unit": "piece" },
+        { "food": "alface", "amount": 150, "unit": "gram" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "azeite", "amount": 15, "unit": "milliliter" },
+        { "food": "vinagre", "amount": 10, "unit": "milliliter" },
+        { "food": "mostarda", "amount": 10, "unit": "gram" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze os ovos em água a ferver durante 9 minutos e passa-os por água fria.",
+        "Tempera o frango com sal e pimenta, grelha-o 5 a 6 minutos de cada lado e corta-o em tiras.",
+        "Junta a alface, a cenoura ralada, o milho escorrido, o frango e os ovos aos gomos.",
+        "Mistura o azeite, o vinagre e a mostarda num frasco e leva o molho à parte, para temperar só na hora."
+      ]
+    },
+    {
+      "key": "salada-massa-salmao-ervilhas",
+      "name": "Salada de massa com salmão e ervilhas",
+      "category": "salad",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 2,
+      "prepMinutes": 20,
+      "packable": true,
+      "fridgeDays": 2,
+      "freezable": false,
+      "ingredients": [
+        { "food": "massa-curta", "amount": 120, "unit": "gram" },
+        { "food": "salmao", "amount": 200, "unit": "gram" },
+        { "food": "ervilhas", "amount": 150, "unit": "gram" },
+        { "food": "cebola-roxa", "amount": 0.5, "unit": "piece" },
+        { "food": "limao", "amount": 1, "unit": "piece" },
+        { "food": "azeite", "amount": 5, "unit": "milliliter" },
+        { "food": "hortela", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" },
+        { "food": "pimenta", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze a massa em água com sal e junta as ervilhas nos últimos 4 minutos. Passa por água fria e escorre.",
+        "Tempera o salmão com sal e pimenta e grelha-o numa frigideira antiaderente, 4 minutos de cada lado. Tira a pele e lasca-o.",
+        "Junta a massa, as ervilhas, o salmão, a cebola roxa picada e hortelã picada.",
+        "Tempera com o sumo do limão, o azeite e pimenta."
+      ]
+    },
+    {
+      "key": "sopa-de-legumes",
+      "name": "Sopa de legumes",
+      "category": "soup",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 6,
+      "prepMinutes": 40,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "batata", "amount": 300, "unit": "gram" },
+        { "food": "cenoura", "amount": 3, "unit": "piece" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho-frances", "amount": 1, "unit": "piece" },
+        { "food": "couve-lombarda", "amount": 150, "unit": "gram" },
+        { "food": "feijao-verde", "amount": 150, "unit": "gram" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 30, "unit": "milliliter" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Descasca e corta em pedaços a batata, a cenoura, a cebola, o alho-francês, a couve e os alhos.",
+        "Coze tudo em 1,5 litros de água com sal durante 25 minutos e tritura com a varinha mágica.",
+        "Junta o feijão-verde cortado e deixa cozer mais 8 minutos.",
+        "Junta o azeite em cru no fim.",
+        "Divide em doses: o que não comeres em 3 dias vai para o congelador."
+      ]
+    },
+    {
+      "key": "caldo-verde",
+      "name": "Caldo verde",
+      "category": "soup",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 6,
+      "prepMinutes": 35,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "batata", "amount": 600, "unit": "gram" },
+        { "food": "couve-galega", "amount": 200, "unit": "gram" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "chourico", "amount": 60, "unit": "gram" },
+        { "food": "azeite", "amount": 30, "unit": "milliliter" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze a batata, a cebola e os alhos em 1,5 litros de água com sal durante 20 minutos e tritura.",
+        "Junta a couve cortada em tiras muito finas e deixa ferver 5 minutos, destapado, para ficar verde.",
+        "Junta o azeite e serve com uma rodela de chouriço em cada prato (cerca de 10 g por dose).",
+        "Divide em doses: o que não comeres em 3 dias vai para o congelador."
+      ]
+    },
+    {
+      "key": "creme-de-cenoura",
+      "name": "Creme de cenoura",
+      "category": "soup",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 6,
+      "prepMinutes": 30,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "cenoura", "amount": 6, "unit": "piece" },
+        { "food": "batata", "amount": 1, "unit": "piece" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 30, "unit": "milliliter" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Descasca e corta em pedaços a cenoura, a batata, a cebola e os alhos.",
+        "Coze tudo em 1 litro de água com sal durante 20 minutos.",
+        "Tritura até ficar cremoso e junta o azeite.",
+        "Divide em doses: o que não comeres em 3 dias vai para o congelador."
+      ]
+    },
+    {
+      "key": "sopa-feijao-couve",
+      "name": "Sopa de feijão com couve",
+      "category": "soup",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 6,
+      "prepMinutes": 40,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "feijao-encarnado-cozido", "amount": 400, "unit": "gram" },
+        { "food": "couve-lombarda", "amount": 250, "unit": "gram" },
+        { "food": "batata", "amount": 300, "unit": "gram" },
+        { "food": "cenoura", "amount": 2, "unit": "piece" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "alho", "amount": 2, "unit": "piece" },
+        { "food": "azeite", "amount": 30, "unit": "milliliter" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze a batata, a cenoura, a cebola, os alhos e metade do feijão em 1,5 litros de água com sal durante 20 minutos e tritura.",
+        "Junta a couve cortada em tiras e o resto do feijão e deixa cozer mais 10 minutos.",
+        "Junta o azeite em cru no fim.",
+        "Divide em doses: o que não comeres em 3 dias vai para o congelador."
+      ]
+    },
+    {
+      "key": "canja-de-galinha",
+      "name": "Canja de galinha",
+      "category": "soup",
+      "mealTypes": ["lunch", "dinner"],
+      "servings": 6,
+      "prepMinutes": 40,
+      "packable": true,
+      "fridgeDays": 3,
+      "freezable": true,
+      "ingredients": [
+        { "food": "coxa-frango", "amount": 400, "unit": "gram" },
+        { "food": "massa-miuda", "amount": 100, "unit": "gram" },
+        { "food": "cebola", "amount": 1, "unit": "piece" },
+        { "food": "cenoura", "amount": 1, "unit": "piece" },
+        { "food": "hortela", "unit": "toTaste" },
+        { "food": "sal", "unit": "toTaste" }
+      ],
+      "steps": [
+        "Coze as coxas de frango com a cebola, a cenoura e sal em 1,5 litros de água durante 25 minutos, retirando a espuma.",
+        "Retira o frango, desfia-o e volta a juntá-lo ao caldo com a cenoura às rodelas.",
+        "Junta a massa miúda e coze durante 8 a 10 minutos.",
+        "Serve com folhas de hortelã.",
+        "Divide em doses: o que não comeres em 3 dias vai para o congelador."
+      ]
+    }
+  ]
+}

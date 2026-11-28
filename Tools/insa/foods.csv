@@ -1,0 +1,84 @@
+key,section,name,insa_code,insa_name,grams_per_piece,piece_name,grams_per_ml,note
+maca,produce,Maçã,40200010,Maçã (média com e sem casca),150,,,
+pera,produce,Pera,680,Pera (5 variedades),150,,,
+laranja,produce,Laranja,658,Laranja (3 variedades),150,,,
+tangerina,produce,Tangerina,691,Tangerina,60,,,
+kiwi,produce,Kiwi,657,"Quivi, ""Kiwi""",75,,,
+abacate,produce,Abacate,624,"Abacate, Hass",140,,,
+limao,produce,Limão,744,"Sumo de limão, fresco (espremido)",35,,1.03,Valores do sumo: um limão dá cerca de 35 g.
+alface,produce,Alface,584,Alface,,,,
+pepino,produce,Pepino,611,Pepino cru,300,,,
+cenoura,produce,Cenoura,600,Cenoura crua,80,,,
+cebola,produce,Cebola,597,Cebola crua,120,,,
+cebola-roxa,produce,Cebola roxa,220001,"Cebola roxa, crua",120,,,
+alho,produce,Alho,8,Alho cru,5,dente,,
+alho-frances,produce,Alho-francês,581,Alho-francês cru,150,,,
+curgete,produce,Curgete,621,Curgete crua,250,,,
+pimento,produce,Pimento,612,Pimento cru,150,,,
+cogumelos,produce,Cogumelos,603,"Cogumelos, genérico",,,,
+batata,produce,Batata,585,Batata crua,150,,,
+batata-doce,produce,Batata-doce,593,Batata doce crua,250,,,
+couve-galega,produce,Couve-galega (para caldo verde),558,Couve-galega crua,,,,
+couve-lombarda,produce,Couve-lombarda,560,Couve-lombarda crua,,,,
+salsa,produce,Salsa,6,Salsa fresca,,,,
+coentros,produce,Coentros,7,Coentros crus,,,,
+hortela,produce,Hortelã,1900000031,Hortelã fresca,,,,
+peito-frango,butcher,Peito de frango,11,"Frango, peito sem pele, cru",,,,
+coxa-frango,butcher,Coxa de frango (sem pele e sem osso),12,"Frango, perna sem pele, crua",,,,
+peito-peru,butcher,Peito de peru,284,"Peru, peito sem pele, cru",,,,
+carne-picada-peru,butcher,Carne picada de peru,284,"Peru, peito sem pele, cru",,,,O INSA não tem carne picada de peru: usa-se o peito de peru sem pele.
+carne-picada-vaca,butcher,Carne picada de vaca,197,Vaca para cozer ou estufar magra crua,,,,O INSA não tem carne picada: usa-se a carne de vaca magra para cozer ou estufar.
+bife-vaca,butcher,Bife de vaca,217,"Vaca, bife cru (valor médio de acém, alcatra e lombo)",,,,
+lombo-porco,butcher,Lombo de porco (febras e bifanas),153,"Porco, lombo cru",,,,
+salmao,fishmonger,Salmão,876,Salmão cru,,,,
+dourada,fishmonger,Dourada,828,Dourada crua,200,,,Uma dourada de cerca de 400 g dá cerca de 200 g de parte comestível.
+robalo,fishmonger,Robalo,871,Robalo cru,200,,,Um robalo de cerca de 400 g dá cerca de 200 g de parte comestível.
+fiambre-peru,deli,Fiambre de peito de peru,1166,"Fiambre, peito de peru",15,fatia,,
+queijo-flamengo,deli,Queijo flamengo,50800032,Queijo flamengo,20,fatia,,
+chourico,deli,Chouriço de carne magro,341,"Chouriço de carne de porco, magro, cru",,,,
+salmao-fumado,deli,Salmão fumado,,,,,,"Não existe na tabela do INSA: valores do Salmão Fumado Pingo Doce (código 5601009997541), do Open Food Facts."
+humus,deli,Húmus,,,,,,"Não existe na tabela do INSA: valores do Hummus Pingo Doce (código 5607047020265), do Open Food Facts."
+ovo,dairyAndEggs,Ovo,83,"Ovo de galinha inteiro, cru",50,,,Ovo M sem casca.
+manteiga,dairyAndEggs,Manteiga,385,Manteiga com sal,,,,
+pao-mistura,bakery,Pão de mistura,430,Pão de mistura de trigo e centeio,35,fatia,,
+pao-forma,bakery,Pão de forma,431,"Pão de forma, de trigo enriquecido",30,fatia,,
+croissant,bakery,Croissant,480,Croissant,50,,,
+tortilha-trigo,bakery,Tortilha de trigo (wrap),,,40,,,"Não existe na tabela do INSA: valores das Tortilhas de Trigo Continente (código 5601312105794, 40 g cada), do Open Food Facts."
+arroz-agulha,pantry,Arroz agulha,402,Arroz agulha cru,,,,
+arroz-basmati,pantry,Arroz basmati,402,Arroz agulha cru,,,,"O INSA não tem arroz basmati: usa-se o arroz agulha, também de grão longo."
+esparguete,pantry,Esparguete,417,Esparguete cru,,,,
+massa-curta,pantry,"Massa curta (penne, fusilli, macarrão)",417,Esparguete cru,,,,O INSA só tem esparguete: a massa curta tem a mesma composição.
+massa-miuda,pantry,"Massa miúda (pevide, estrelinhas)",418,Massa miúda crua,,,,
+pao-ralado,pantry,Pão ralado,18,Pão ralado,,,,
+grao-bico-cozido,pantry,Grão-de-bico cozido (lata ou frasco),536,"Grão-de-bico, demolhado, cozido",,,,"Peso escorrido. Valores do grão cozido em casa, parecidos com os do grão de lata."
+feijao-encarnado-cozido,pantry,Feijão encarnado cozido (lata),240002,"Feijão encarnado, seco, demolhado, cozido",,,,"Peso escorrido. Valores do feijão cozido em casa, parecidos com os do feijão de lata."
+feijao-frade-cozido,pantry,Feijão-frade cozido (lata),530,"Feijão frade, seco, demolhado, cozido",,,,"Peso escorrido. Valores do feijão cozido em casa, parecidos com os do feijão de lata."
+feijao-branco-cozido,pantry,Feijão branco cozido (lata),532,"Feijão branco, demolhado, cozido",,,,"Peso escorrido. Valores do feijão cozido em casa, parecidos com os do feijão de lata."
+atum-lata,pantry,Atum em lata (em óleo),814,Atum conserva em óleo,,,,Peso escorrido. O atum ao natural tem menos gordura e menos calorias.
+milho-doce,pantry,Milho doce (lata),1900000083,Milho doce em conserva,,,,Peso escorrido.
+tomate-pelado,pantry,Tomate pelado (lata),616,Tomate em conserva ao natural,,,,
+concentrado-tomate,pantry,Concentrado de tomate,1900000080,Tomate concentrado,,,,
+azeitonas,pantry,Azeitonas,703,Azeitona,,,,
+leite-coco,pantry,Leite de coco (lata),1205,"Leite de coco, enlatado",,,0.97,
+molho-soja,pantry,Molho de soja,2120000007,Molho de soja,,,1.17,
+mostarda,pantry,Mostarda,1210,Condimento de mostarda,,,,
+vinagre,pantry,Vinagre,314,Vinagre,,,1.01,
+azeite,pantry,Azeite,395,Azeite (4 marcas),,,0.91,
+manteiga-amendoim,pantry,Manteiga de amendoim,700,"Amendoim, miolo, torrado sem sal",,,,"O INSA não tem manteiga de amendoim: usa-se o amendoim torrado sem sal, que corresponde à manteiga 100 % amendoim."
+amendoa,pantry,Amêndoa,697,"Amêndoa, miolo, com pele",,,,
+noz,pantry,Noz,708,"Noz, miolo",,,,
+caju,pantry,Castanha de caju,1900000052,"Castanha de caju torrada, sem sal",,,,
+tremocos,pantry,Tremoços,548,"Tremoço, cozido e salgado",,,,
+sal,pantry,Sal,972,Sal,,,,
+pimenta,pantry,Pimenta moída,961,Pimenta moída,,,,
+caril,pantry,Caril em pó,1193,Caril em pó,,,,
+cominhos,pantry,Cominhos,1900000045,Cominhos,,,,
+colorau,pantry,Colorau,1197,Colorau,,,,
+louro,pantry,Louro,,,,,,"Não existe na tabela do INSA. Usa-se q.b., por isso não conta para a nutrição."
+brocolos,frozen,Brócolos,550,Brócolos crus,,,,
+espinafres,frozen,Espinafres,608,Espinafres crus,,,,
+feijao-verde,frozen,Feijão-verde,577,Feijão-verde fresco cru,,,,
+ervilhas,frozen,Ervilhas,573,"Ervilhas, grão, congeladas cruas",,,,
+pescada,frozen,Pescada,966,Pescada crua (valor médio),,,,
+bacalhau-demolhado,frozen,Bacalhau demolhado,804,"Bacalhau seco e salgado, demolhado cru",,,,
+camarao,frozen,Camarão descascado,969,Camarão cru,,,,

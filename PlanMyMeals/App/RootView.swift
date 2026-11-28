@@ -23,5 +23,5 @@ struct RootView: View {
 
 #Preview {
     RootView()
-        .modelContainer(for: [Food.self, Recipe.self, RecipeIngredient.self], inMemory: true)
+        .modelContainer(previewContainer())
 }
